@@ -1,4 +1,21 @@
-# SmartAstro: third-party notices / Hinweise zu Komponenten Dritter
+# SmartAstro · Third-party notices / Hinweise zu Komponenten Dritter
+
+SmartAstro is closed source and free to use (see [LICENSE.txt](LICENSE.txt)). It contains or uses the following components and data by others,
+which remain under their own licences. The full licence texts are in the folder [licenses](licenses/).
+
+SmartAstro ist Closed Source und kostenlos (siehe [LICENSE.txt](LICENSE.txt)). Die folgenden Bestandteile und Daten stammen von Dritten
+und bleiben unter ihren eigenen Lizenzen. Die vollständigen Lizenztexte liegen im Ordner [licenses](licenses/).
+
+| Component / Bestandteil | Licence / Lizenz | Full text / Volltext |
+|---|---|---|
+| SCUNet models (fine noise reduction) | Apache 2.0 | [SCUNet_LICENSE_Apache-2.0.txt](licenses/SCUNet_LICENSE_Apache-2.0.txt) |
+| KAIR (source of the SCUNet weights) | MIT | [KAIR_LICENSE_MIT.txt](licenses/KAIR_LICENSE_MIT.txt) |
+| Font Exo 2 | SIL OFL 1.1 | [OFL_Exo2.txt](licenses/OFL_Exo2.txt) |
+| Font Source Sans 3 | SIL OFL 1.1 | [OFL_SourceSans3.txt](licenses/OFL_SourceSans3.txt) |
+| OpenNGC object catalogue | CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/ |
+| Gaia DR3 star catalogue (optional download) | CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/ |
+
+## Details
 
 ```text
 SmartAstro - Hinweise zu Komponenten Dritter / Third-party notices
@@ -68,4 +85,16 @@ OBJEKTKATALOG  (data/objects.json.gz, data/objects_ongc.json.gz)
 - Wikidata (https://www.wikidata.org), CC0 1.0: Positionen, Namen und ein Teil der Entfernungen.
 - Entfernungen bekannter Objekte: gerundete Werte aus allgemeiner Fachliteratur.
 
+GAIA DR3 STERNKATALOG / STAR CATALOGUE  ("Find position", optional download)
+-----------------------------------------------------------------------------
+- Datei / file:  catalog/gaia/siril_cat_healpix8_astro.dat (wird nur auf Wunsch heruntergeladen / downloaded only on request;
+  liegt nicht im Programm / not shipped with the program; Hinweis auch in catalog/gaia/GAIA_CATALOG_LICENSE.txt)
+- Quelle / source:  "Siril Astrometry Catalogue extracted from Gaia DR3", Cyril Richard et al., Zenodo,
+  DOI 10.5281/zenodo.14692304, https://zenodo.org/records/14692304
+- Lizenz / licence:  CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ ; unverändert benutzt / used unchanged.
+- Online-Abfragen / online queries:  Gaia DR3 über / via ESA Gaia Archive, ARI Heidelberg, VizieR (CDS) und Siril-Mirrors.
+- This work has made use of data from the European Space Agency (ESA) mission Gaia (https://www.cosmos.esa.int/gaia),
+  processed by the Gaia Data Processing and Analysis Consortium (DPAC,
+  https://www.cosmos.esa.int/web/gaia/dpac/consortium). Funding for the DPAC has been provided by national institutions,
+  in particular the institutions participating in the Gaia Multilateral Agreement.
 ```

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation (Quick Guide and Manual, 5 languages)
+    url: https://github.com/StarLog-Skorpid/SmartAstro/blob/main/docs/README.md
+    about: Many questions are answered in the Quick Guide and the Manual.
+  - name: Video tutorials
+    url: https://github.com/StarLog-Skorpid/SmartAstro#video-tutorials
+    about: The tutorial in English, German, Spanish, French and Chinese.

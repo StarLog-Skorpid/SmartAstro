@@ -1,0 +1,63 @@
+name: Bug report / Fehler melden
+description: Something does not work as expected. / Etwas funktioniert nicht wie erwartet.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping to improve SmartAstro! Please write in English or German if you can (other languages are fine too).
+        Danke, dass du hilfst, SmartAstro zu verbessern!
+  - type: input
+    id: version
+    attributes:
+      label: SmartAstro version
+      description: Shown under the ? in the title bar, e.g. 1.12.26b
+      placeholder: "1.12.26b"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: ["Windows 11", "Windows 10", "other / andere"]
+    validations:
+      required: true
+  - type: dropdown
+    id: telescope
+    attributes:
+      label: Telescope / camera
+      options: ["ZWO Seestar S50", "ZWO Seestar S30", "DWARF 3", "DWARF II", "other telescope or camera / anderes Teleskop oder Kamera"]
+    validations:
+      required: true
+  - type: dropdown
+    id: filetype
+    attributes:
+      label: File type
+      options: ["FITS", "TIFF", "PNG", "JPG", "several filter files / mehrere Filterdateien"]
+    validations:
+      required: true
+  - type: input
+    id: step
+    attributes:
+      label: Step or function
+      description: In which step or menu does it happen? (e.g. Remove gradient, Auto workflow, Export)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag a screenshot of the window here if possible.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file
+      description: "Settings › Open log file: please drag the file SmartAstro_Log.txt here (or paste the last lines)."

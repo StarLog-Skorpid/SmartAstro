@@ -18,7 +18,7 @@ Copyright (c) 2026 Benjamin Bender. All rights reserved. / Alle Rechte vorbehalt
 
 4. Pictures you create with SmartAstro belong to you. This license does not claim any rights to them.
 
-5. Third-party components (for example PySide6, NumPy, SciPy, OpenCV, Astropy, ONNX Runtime, the SCUNet models and the OpenNGC catalogue, see THIRD_PARTY_NOTICES.md) remain under their own licenses.
+5. Third-party components (for example PySide6, NumPy, SciPy, OpenCV, Astropy, ONNX Runtime, the SCUNet models, the OpenNGC catalogue and the optional Gaia DR3 star catalogue, see THIRD_PARTY_NOTICES.md) remain under their own licenses.
 
 6. No warranty. The program is provided "as is", without warranty of any kind. The author is not liable for damages
    arising from its use, as far as the law allows.
@@ -42,7 +42,7 @@ Copyright (c) 2026 Benjamin Bender. All rights reserved. / Alle Rechte vorbehalt
 
 4. Bilder, die du mit SmartAstro erstellst, gehören dir. Diese Lizenz erhebt keine Ansprüche darauf.
 
-5. Komponenten Dritter (zum Beispiel PySide6, NumPy, SciPy, OpenCV, Astropy, ONNX Runtime, die SCUNet-Modelle und der OpenNGC-Katalog, siehe THIRD_PARTY_NOTICES.md) bleiben unter ihren eigenen Lizenzen.
+5. Komponenten Dritter (zum Beispiel PySide6, NumPy, SciPy, OpenCV, Astropy, ONNX Runtime, die SCUNet-Modelle, der OpenNGC-Katalog und der optionale Gaia-DR3-Sternkatalog, siehe THIRD_PARTY_NOTICES.md) bleiben unter ihren eigenen Lizenzen.
 
 6. Keine Gewährleistung. Das Programm wird "wie besehen" bereitgestellt, ohne Gewähr. Der Autor haftet nicht für
    Schäden durch die Nutzung, soweit das Gesetz das zulässt.

@@ -1,131 +1,160 @@
-# SmartAstro
+<p align="center"><img src="images/banner.png" alt="SmartAstro" width="100%"></p>
 
-**Turn the stacked pictures of your smart telescope into finished astrophotos, step by step, with a single click if you like. A free Windows program.**
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-C2A061?style=for-the-badge&labelColor=1C1A17&logo=windows&logoColor=EDE8DF" alt="Windows: 10 | 11">
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Version-1.12.26b-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Version: 1.12.26b"></a>
+  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/Licence-Freeware-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Licence: Freeware"></a>
+  <img src="https://img.shields.io/badge/UI-5%20languages-C2A061?style=for-the-badge&labelColor=1C1A17" alt="UI: 5 languages">
+  <a href="https://ko-fi.com/skorpid"><img src="https://img.shields.io/badge/Ko--fi-Support-C2A061?style=for-the-badge&labelColor=1C1A17&logo=kofi&logoColor=EDE8DF" alt="Ko-fi: Support"></a>
+</p>
 
-[Download (Releases)](../../releases/latest) · [Support on Ko-fi](https://ko-fi.com/skorpid) · Contact: starlog.developer@gmail.com
+<h3 align="center">Turn the stacked pictures of your smart telescope into finished astrophotos.</h3>
 
-🌐 **English** · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [中文](README.zh-CN.md)
+<p align="center">Step by step with recommended values, or fully automatic with one click. Free for Windows.</p>
 
-![Rosette Nebula before and after SmartAstro](images/rosette_before_after.jpg)
-*Rosette Nebula (NGC 2237): master stack from the telescope on the left, the same data after SmartAstro on the right. 2 h 30 min exposure.*
+<p align="center">
+  <a href="../../releases/latest"><b>⬇ Download</b></a> &nbsp;·&nbsp;
+  <a href="docs/quick-guide/README.md"><b>Quick Guide</b></a> &nbsp;·&nbsp;
+  <a href="docs/manual/MANUAL_en.md"><b>Manual</b></a> &nbsp;·&nbsp;
+  <a href="#video-tutorials"><b>▶ Videos</b></a> &nbsp;·&nbsp;
+  <a href="https://ko-fi.com/skorpid"><b>♥ Support</b></a>
+</p>
+
+<p align="center">🌐 <b>English</b> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.zh-CN.md">中文</a></p>
 
 ---
 
-## What is SmartAstro for?
+## What is SmartAstro?
 
-Smart telescopes such as the ZWO Seestar or the DWARF deliver a stacked picture after a night under the stars. It holds far more than the little preview on the phone shows, but getting it out normally means learning big astro programs with hundreds of functions.
+Smart telescopes such as the **ZWO Seestar** or the **DWARF** deliver a stacked picture after a night under the stars. It holds far more than the little preview on the phone shows, but getting it out usually means learning big astro programs with hundreds of functions.
 
-SmartAstro takes you through it in a fixed, sensible order. You open your stacked file, and the program leads you from cleaning up to the finished picture. Every step measures your picture and suggests its own values, so a click on **Run** is usually enough. If you want more control, every slider is there, every step can be compared, undone or skipped, and you can change the order.
+SmartAstro leads you from the stack to the finished picture in six phases. Every step measures your picture and suggests its own values, so a click on **Run** is usually enough. If you want more control, every slider is there, and every step can be compared, undone or skipped. Short on time? The **Auto workflow** does it all by itself, for one picture or a whole folder.
 
-Short on time? The **Auto workflow** edits one picture or a whole folder by itself with the recommended values.
+<p align="center"><img src="images/gallery/rosette_before_after.jpg" alt="Rosette Nebula (NGC 2237): the stack from the telescope on the left, the same data after SmartAstro on the right." width="100%"><br><sub>Rosette Nebula (NGC 2237): the stack from the telescope on the left, the same data after SmartAstro on the right.</sub></p>
 
-## The interface
+## Gallery
 
-![SmartAstro main window](images/ui_main.jpg)
-*Main window: the phases with their steps and options on the left, the picture in the middle, a snapshot of every step on the right. Here a crop has been moved into its own compare window.*
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="images/gallery/ic1805_heart.jpg" alt="Heart Nebula · IC 1805" width="100%"><br><sub>Heart Nebula · IC 1805</sub></td>
+    <td align="center" width="33%"><img src="images/gallery/ic63_ghost.jpg" alt="Ghost Nebula · IC 63" width="100%"><br><sub>Ghost Nebula · IC 63</sub></td>
+    <td align="center" width="33%"><img src="images/gallery/ic5070_pelican.jpg" alt="Pelican Nebula · IC 5070" width="100%"><br><sub>Pelican Nebula · IC 5070</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><img src="images/gallery/m16_eagle.jpg" alt="Eagle Nebula · M 16 (SHO)" width="100%"><br><sub>Eagle Nebula · M 16 (SHO)</sub></td>
+    <td align="center" width="33%"><img src="images/gallery/ngc281_pacman.jpg" alt="Pacman Nebula · NGC 281 (SHO)" width="100%"><br><sub>Pacman Nebula · NGC 281 (SHO)</sub></td>
+    <td align="center" width="33%"><img src="images/gallery/ngc7635_bubble.jpg" alt="Bubble Nebula · NGC 7635 (SHO)" width="100%"><br><sub>Bubble Nebula · NGC 7635 (SHO)</sub></td>
+  </tr>
+</table>
 
-![Andromeda Galaxy processed with SmartAstro](images/m31_andromeda.jpg)
-*Andromeda Galaxy (M31), DWARF 3, 3 h 07 min. Object name and data are drawn in by SmartAstro if you like.*
+<p align="center"><sub>All pictures processed with SmartAstro.</sub></p>
 
-## What can SmartAstro do?
+## Highlights
 
-**Prepare** (linear data)
-- **SmartCrop** finds and removes the uneven borders of a stack by itself, rotation and picture formats included
-- **Find position** (plate solving) with its own solver, no other program needed
-- **Remove hot pixels**, with automatically measured limits
-- **Remove gradient** with **SmartGradient**, my own gradient removal that knows where galaxies and nebulae are in the sky, or with GraXpert. "Compare both" shows the two side by side.
-- **Neutralise background**
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>✦ Auto workflow</b><br>One picture, several filter files or a whole folder, processed by itself with the recommended values.</td>
+    <td width="50%" valign="top"><b>⚙ Recommended values</b><br>Every step measures your picture and sets its sliders accordingly.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>◐ SmartGradient</b><br>Gradient removal that knows where galaxies and nebulae are in the sky, or GraXpert. “Compare both” shows them side by side.</td>
+    <td width="50%" valign="top"><b>✧ Find position and colours</b><br>Own plate solving, offline with the optional star catalogue, and colour calibration with the Gaia star colours.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>◑ SmartMask stretch</b><br>Stretches galaxies, faint and bright nebulae each in their own way.</td>
+    <td width="50%" valign="top"><b>★ Hubble look</b><br>Five looks for dual-band and narrowband data, “Compare all” shows them side by side.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>⧉ Snapshots and A/B compare</b><br>Every step is kept: compare, go back, undo, linked compare windows.</td>
+    <td width="50%" valign="top"><b>✎ Ready to share</b><br>JPG, PNG, TIFF, FITS, object names, signature, info box, before/after and workflow picture.</td>
+  </tr>
+</table>
 
-**Calibrate**
-- **Colour calibration** against the measured star colours of the Gaia catalogue, with the sensor and filter curves of common smart telescopes
-- **Remove green cast**, its strength measured from your picture
+## A look inside
 
-**Clarify**
-- **Sharpen**, **reduce noise** and **remove stars** with the programs you have installed, or with SmartAstro's own methods
-- **Compare all** runs every installed tool with its recommended values and shows the results next to each other
+<p align="center"><img src="images/screens/main_window.jpg" alt="Main window: phases, steps and options on the left, the picture in the middle, a snapshot of every step on the right." width="100%"><br><sub>Main window: phases, steps and options on the left, the picture in the middle, a snapshot of every step on the right.</sub></p>
 
-**Stretch, colour and refine**
-- **Stretch with SmartMask**: the brightness is stretched according to the object, galaxies and faint nebulae differently from bright emission nebulae
-- **Curves**, **saturation**, **colour shift** and a **Hubble look** for duo-band and narrowband data
-- **Local contrast**, **remove veil**, **nebula transparency**
-- **Fine noise reduction** with built-in AI models
-- **Stars back**, with their own size and brightness
+<table>
+  <tr>
+    <td width="42%" align="center"><img src="images/screens/auto_workflow.jpg" alt="Auto workflow: files or a folder, settings, output, and off it goes." width="100%"><br><sub>Auto workflow: files or a folder, settings, output, and off it goes.</sub></td>
+    <td width="58%" align="center"><img src="images/screens/step_hubble.jpg" alt="Every step with its options: here the Hubble look on a broadband and a dual-band picture." width="100%"><br><sub>Every step with its options: here the Hubble look on a broadband and a dual-band picture.</sub></td>
+  </tr>
+</table>
 
-**Output**
-- Export as **JPG**, **PNG (16 bit)**, **TIFF (16 bit)** or **FITS (32 bit)**
-- **Before / after picture** and **workflow picture** with all steps, ready to share
-- Object names, coordinate grid, scale and an info box can be drawn into the picture
+## Video tutorials
 
-**Everywhere**
-- A **snapshot** of every step, **A/B compare**, separate **compare windows** with linked zoom
-- **Auto workflow** for single pictures, several files or whole folders. Filter files that belong together become one picture.
-- Save your own **workflows** and mark a favourite
-- Works **offline**. Only finding the position and the colour calibration need the internet.
-- Interface in **English, German, French, Spanish and Chinese**
+Watch the tutorial in English:
 
-## Why SmartAstro?
+<p align="center"><a href="https://youtu.be/HTxfF79EB7w"><img src="https://img.youtube.com/vi/HTxfF79EB7w/hqdefault.jpg" alt="SmartAstro tutorial (English)" width="560"></a></p>
 
-| Usual way | With SmartAstro |
-|---|---|
-| Several programs, each with its own handling | One program, one clear route from the stack to the export |
-| You have to know which step comes when | Six phases in a sensible order, every step explained |
-| Values by feeling | Every step measures your picture and suggests its values |
-| You see only at the end whether a step made it worse | Snapshot after every step, A/B compare, undo |
-| Trying out several tools takes ages | "Compare all": every tool with its best values side by side |
-| Every picture by hand | Auto workflow for a whole folder |
+The tutorial in every language (English text with subtitles):
 
-## How to use it
+<table>
+  <tr>
+    <td align="center"><a href="https://youtu.be/HTxfF79EB7w"><img src="https://img.youtube.com/vi/HTxfF79EB7w/mqdefault.jpg" alt="English" width="160"><br><b>English</b></a></td>
+    <td align="center"><a href="https://youtu.be/XkSazzmgAPA"><img src="https://img.youtube.com/vi/XkSazzmgAPA/mqdefault.jpg" alt="Deutsch" width="160"><br><b>Deutsch</b></a></td>
+    <td align="center"><a href="https://youtu.be/nFDTIHkG5go"><img src="https://img.youtube.com/vi/nFDTIHkG5go/mqdefault.jpg" alt="Español" width="160"><br><b>Español</b></a></td>
+    <td align="center"><a href="https://youtu.be/S-uC6BMohxE"><img src="https://img.youtube.com/vi/S-uC6BMohxE/mqdefault.jpg" alt="Français" width="160"><br><b>Français</b></a></td>
+    <td align="center"><a href="https://youtu.be/zb8JPsiSv_g"><img src="https://img.youtube.com/vi/zb8JPsiSv_g/mqdefault.jpg" alt="中文" width="160"><br><b>中文</b></a></td>
+  </tr>
+</table>
 
-1. **Open** your stacked picture (FITS, TIFF, PNG or JPG). Several filter files of the same object can be opened together.
-2. Go through the phases **Prepare → Calibrate → Clarify → Stretch → Colour → Refine**. In each step, click **Run**, or **Skip** if your picture does not need it.
-3. Not happy with a step? Change the slider and run it again, or click an earlier snapshot to go back.
-4. Click **Save result** at the top right, or use the **Output** menu for the before/after and workflow pictures.
+## Documentation
 
-Or click **✦ Auto workflow** in the menu bar, choose files or a folder, and let SmartAstro do it all.
+The **Quick Guide** shows the first start, the Auto workflow and the step-by-step way on a few pages. The **Manual** explains every menu, every step and every slider.
 
-## Recommended additional programs
+| Language | Quick Guide | Manual |
+|---|---|---|
+| **English** | [web page](docs/quick-guide/README.md) · [PDF](docs/pdf/SmartAstro_Quick_Guide_EN.pdf) | [web page](docs/manual/MANUAL_en.md) · [PDF](docs/pdf/SmartAstro_Manual_EN.pdf) |
+| Deutsch | [web page](docs/quick-guide/QUICK_GUIDE_de.md) · [PDF](docs/pdf/SmartAstro_Quick_Guide_DE.pdf) | [web page](docs/manual/MANUAL_de.md) · [PDF](docs/pdf/SmartAstro_Manual_DE.pdf) |
+| Español | [web page](docs/quick-guide/QUICK_GUIDE_es.md) · [PDF](docs/pdf/SmartAstro_Quick_Guide_ES.pdf) | [web page](docs/manual/MANUAL_es.md) · [PDF](docs/pdf/SmartAstro_Manual_ES.pdf) |
+| Français | [web page](docs/quick-guide/QUICK_GUIDE_fr.md) · [PDF](docs/pdf/SmartAstro_Quick_Guide_FR.pdf) | [web page](docs/manual/MANUAL_fr.md) · [PDF](docs/pdf/SmartAstro_Manual_FR.pdf) |
+| 中文 | [web page](docs/quick-guide/QUICK_GUIDE_zh.md) · [PDF](docs/pdf/SmartAstro_Quick_Guide_ZH.pdf) | [web page](docs/manual/MANUAL_zh.md) · [PDF](docs/pdf/SmartAstro_Manual_ZH.pdf) |
 
-SmartAstro works on its own. If one of the following programs is installed, SmartAstro finds it at the first start and offers it as an extra tool in the matching steps (**Settings → External tools**):
+## Download and first start
+
+1. Download `SmartAstro.exe` from the **[latest release](../../releases/latest)**.
+2. Start it with a double-click. No installation is needed.
+3. Choose your language. SmartAstro then looks for the optional programs below by itself.
+
+> **Windows SmartScreen:** SmartAstro is free and not signed with a paid certificate. If Windows shows *“Windows protected your PC”*, click **More info** and then **Run anyway**.
+
+### System requirements
+
+- Windows 10 or 11, 64 bit, 16 GB memory recommended, screen 1600 × 900 or more
+- Stacked pictures (FITS, TIFF, PNG, JPG) from a smart telescope or any other camera: RGB, dual-band, dual duo-band or single filter files
+- Internet only for finding the position and the colour calibration; with the optional offline star catalogue, finding the position works without it
+
+### Optional additional programs
+
+SmartAstro works on its own. If one of these programs is installed, it is offered as an extra tool in the matching steps (**Settings › External tools**):
 
 | Program | Used for | Price |
 |---|---|---|
 | [GraXpert](https://github.com/Steffenhir/GraXpert/releases) | Remove gradient, reduce noise, sharpen | free |
-| [RC Astro](https://www.rc-astro.com) (BlurXTerminator, NoiseXTerminator, StarXTerminator) | Sharpen, reduce noise, remove stars | paid |
+| [RC Astro (BlurXTerminator, NoiseXTerminator, StarXTerminator)](https://www.rc-astro.com) | Sharpen, reduce noise, remove stars | paid |
 | [Cosmic Clarity](https://www.setiastro.com/cosmic-clarity) | Sharpen, reduce noise | free |
 | [StarNet](https://www.starnetastro.com) | Remove stars | free |
 
-These programs are not part of SmartAstro and are not included. Their own licences apply.
+These programs are not part of SmartAstro and come with their own licences.
 
-## System requirements
+## Feedback and support
 
-- **Windows 10 or 11, 64 bit**
-- **Memory:** 16 GB recommended
-- **Screen:** 1600 × 900 or more recommended
-- **Input:** stacked pictures from a smart telescope or any other camera: RGB, duo-band, dual duo-band or single filter files
-- **Internet:** only for finding the position and for the colour calibration
+- Found a bug or have an idea? Open an **[issue](../../issues/new/choose)**. Please attach the log file (**Settings › Open log file**).
+- Contact: **starlog.developer@gmail.com**
 
-## Installation
+SmartAstro holds countless evenings and weekends. If it helps you with your pictures, I am glad about your support:
 
-1. Download the latest version from [Releases](../../releases/latest)
-2. Start `SmartAstro.exe`. No installation needed.
-3. At the first start, choose your language. SmartAstro then looks for the additional programs by itself.
-
-> Windows sometimes shows a SmartScreen warning for new programs. "More info → Run anyway" starts SmartAstro.
-
-SmartAstro checks every few days whether a new version is out, and you can check at any time under **Settings → Check for updates**.
-
-## Licence
-
-SmartAstro is **free**, but **not open source**. All rights belong to Benjamin Bender. You may use the released program free of charge for your own, non-commercial use. Copying, modifying, redistributing or selling the program or its code is not allowed without my permission. Details: [LICENSE.txt](LICENSE.txt). Components of others that are used: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The pictures you create with SmartAstro belong to you.
-
-## Support and contact
-
-This program holds countless evenings and weekends and a lot of my own money. If SmartAstro helps you with your pictures, I am glad about your support for this and my other projects:
-
-[![Support me on Ko-fi](images/kofi.png)](https://ko-fi.com/skorpid)
-
-Feedback, ideas and bug reports: **starlog.developer@gmail.com** or as an [issue](../../issues) here on GitHub.
+<p align="center"><a href="https://ko-fi.com/skorpid"><img src="images/kofi.png" alt="Ko-fi" height="44"></a></p>
 
 Also by me: [Quick Hubble Creator (QHC)](https://github.com/StarLog-Skorpid/Quick-Hubble-Creator---QHC), from narrowband data to the Hubble look.
 
-*SmartAstro, by Benjamin Bender*
+## Licence and credits
+
+SmartAstro is **free, but not open source**; the source code is not public. You may use the released program free of charge for your own, non-commercial use. Details: [LICENSE.txt](LICENSE.txt). The pictures you create belong to you.
+
+Third-party components and data (Gaia DR3 star catalogue CC BY 4.0, OpenNGC CC BY-SA 4.0, SCUNet, Qt for Python, fonts and more): [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Changes per version: [CHANGELOG.md](CHANGELOG.md).
+
+---
+
+<p align="center"><sub>SmartAstro · made with ✦ by Benjamin Bender</sub></p>

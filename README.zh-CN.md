@@ -1,131 +1,160 @@
-# SmartAstro
+<p align="center"><img src="images/banner.png" alt="SmartAstro" width="100%"></p>
 
-**把智能望远镜叠加好的图片一步一步变成完成的天文照片，也可以一键完成。一款免费的 Windows 程序。**
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-C2A061?style=for-the-badge&labelColor=1C1A17&logo=windows&logoColor=EDE8DF" alt="Windows: 10 | 11">
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Version-1.12.26b-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Version: 1.12.26b"></a>
+  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/License-%E5%85%8D%E8%B4%B9%E8%BD%AF%E4%BB%B6-C2A061?style=for-the-badge&labelColor=1C1A17" alt="License: 免费软件"></a>
+  <img src="https://img.shields.io/badge/UI-5%20%E7%A7%8D%E8%AF%AD%E8%A8%80-C2A061?style=for-the-badge&labelColor=1C1A17" alt="UI: 5 种语言">
+  <a href="https://ko-fi.com/skorpid"><img src="https://img.shields.io/badge/Ko--fi-%E6%94%AF%E6%8C%81-C2A061?style=for-the-badge&labelColor=1C1A17&logo=kofi&logoColor=EDE8DF" alt="Ko-fi: 支持"></a>
+</p>
 
-[下载 (Releases)](../../releases/latest) · [在 Ko-fi 上支持](https://ko-fi.com/skorpid) · 联系：starlog.developer@gmail.com
+<h3 align="center">把智能望远镜叠加好的图片变成完成的天文照片。</h3>
 
-🌐 [English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · **中文**
+<p align="center">可按推荐数值逐步处理，也可一键全自动完成。Windows 免费软件。</p>
 
-![用 SmartAstro 处理的仙女座星系](images/m31_andromeda.jpg)
-*仙女座星系 (M31)，DWARF 3，曝光 3 小时 07 分。如有需要，SmartAstro 会把天体名称和数据写入图片。*
+<p align="center">
+  <a href="../../releases/latest"><b>⬇ 下载</b></a> &nbsp;·&nbsp;
+  <a href="docs/quick-guide/QUICK_GUIDE_zh.md"><b>快速指南</b></a> &nbsp;·&nbsp;
+  <a href="docs/manual/MANUAL_zh.md"><b>手册</b></a> &nbsp;·&nbsp;
+  <a href="#视频教程"><b>▶ 视频</b></a> &nbsp;·&nbsp;
+  <a href="https://ko-fi.com/skorpid"><b>♥ 支持</b></a>
+</p>
+
+<p align="center">🌐 <a href="README.md">English</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>中文</b></p>
 
 ---
 
-## SmartAstro 是做什么的？
+## SmartAstro 是什么？
 
-ZWO Seestar、DWARF 等智能望远镜在星空下拍摄一夜后，会给出一张叠加好的图片。图片里的信息远比手机上的小预览多，但要把它们处理出来，通常需要学习功能多达数百项的大型天文软件。
+**ZWO Seestar**、**DWARF** 等智能望远镜在星空下拍摄一夜后，会给出一张叠加好的图片。图片里的信息远比手机上的小预览多，但要把它们处理出来，通常需要学习功能多达数百项的大型天文软件。
 
-SmartAstro 按照固定且合理的顺序带你完成处理。打开叠加文件后，程序会从清理一直引导到最终成片。每一步都会测量你的图片并给出推荐数值，所以通常只需点击 **执行**。想要更多控制时，所有滑块都在，每一步都可以比较、撤销或跳过，顺序也可以调整。
+SmartAstro 用六个阶段带你从叠加图走到成片。每一步都会测量你的图片并给出推荐数值，所以通常只需点击 **执行**。想要更多控制时，所有滑块都在，每一步都可以比较、撤销或跳过。时间不够？**自动流程** 会自动处理一张图片或整个文件夹。
 
-时间不够？**自动流程** 会用推荐数值自动处理一张图片或整个文件夹。
+<p align="center"><img src="images/gallery/rosette_before_after.jpg" alt="玫瑰星云 (NGC 2237)：左边是望远镜的叠加图，右边是同一数据经 SmartAstro 处理后的结果。" width="100%"><br><sub>玫瑰星云 (NGC 2237)：左边是望远镜的叠加图，右边是同一数据经 SmartAstro 处理后的结果。</sub></p>
 
-## 界面
+## 作品展示
 
-![SmartAstro 主窗口](images/ui_main.jpg)
-*主窗口：左侧是各个阶段及其步骤和选项，中间是图片，右侧是每一步的快照。图中一个裁剪结果被放到了单独的比较窗口里。*
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="images/gallery/ic1805_heart.jpg" alt="心形星云 · IC 1805" width="100%"><br><sub>心形星云 · IC 1805</sub></td>
+    <td align="center" width="33%"><img src="images/gallery/ic63_ghost.jpg" alt="幽灵星云 · IC 63" width="100%"><br><sub>幽灵星云 · IC 63</sub></td>
+    <td align="center" width="33%"><img src="images/gallery/ic5070_pelican.jpg" alt="鹈鹕星云 · IC 5070" width="100%"><br><sub>鹈鹕星云 · IC 5070</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><img src="images/gallery/m16_eagle.jpg" alt="鹰状星云 · M 16 (SHO)" width="100%"><br><sub>鹰状星云 · M 16 (SHO)</sub></td>
+    <td align="center" width="33%"><img src="images/gallery/ngc281_pacman.jpg" alt="吃豆人星云 · NGC 281 (SHO)" width="100%"><br><sub>吃豆人星云 · NGC 281 (SHO)</sub></td>
+    <td align="center" width="33%"><img src="images/gallery/ngc7635_bubble.jpg" alt="气泡星云 · NGC 7635 (SHO)" width="100%"><br><sub>气泡星云 · NGC 7635 (SHO)</sub></td>
+  </tr>
+</table>
 
-![玫瑰星云处理前后](images/rosette_before_after.jpg)
-*玫瑰星云 (NGC 2237)：左边是望远镜的叠加图，右边是同一数据经 SmartAstro 处理后的结果。曝光 2 小时 30 分。*
+<p align="center"><sub>所有图片均由 SmartAstro 处理。</sub></p>
 
-## SmartAstro 能做什么？
+## 亮点
 
-**准备**（线性数据）
-- **SmartCrop** 自动找到并裁掉叠加图不均匀的边缘，支持旋转和图片比例
-- **确定位置**（星图解析 / plate solving），使用自带的解析器，无需其他程序
-- **去除热像素**，阈值自动测量
-- **去除梯度**：使用我自己开发的 **SmartGradient**（它知道天空中哪里有星系和星云），或使用 GraXpert。“比较两者”可并排显示两种结果。
-- **背景中和**
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>✦ 自动流程</b><br>一张图片、多个滤镜文件或整个文件夹，按推荐数值自动处理。</td>
+    <td width="50%" valign="top"><b>⚙ 推荐数值</b><br>每一步都会测量你的图片并相应地设置滑块。</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>◐ SmartGradient</b><br>知道星系和星云在天空中位置的去渐变，或使用 GraXpert。“两者对比”会把它们并排显示。</td>
+    <td width="50%" valign="top"><b>✧ 位置与颜色</b><br>自带的天体定位（plate solving），配合可选星表可离线使用；以及基于 Gaia 恒星颜色的颜色校准。</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>◑ SmartMask 拉伸</b><br>对星系、暗弱星云和明亮星云分别采用合适的拉伸方式。</td>
+    <td width="50%" valign="top"><b>★ 哈勃风格</b><br>为双波段和窄带数据提供五种风格，“全部对比”会把它们并排显示。</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>⧉ 快照与 A/B 对比</b><br>每一步都会保留：比较、返回、撤销、联动的对比窗口。</td>
+    <td width="50%" valign="top"><b>✎ 随时分享</b><br>JPG、PNG、TIFF、FITS，天体名称、签名、信息框、前后对比图和流程图。</td>
+  </tr>
+</table>
 
-**校准**
-- **颜色校准**：依据 Gaia 星表实测的恒星颜色，并考虑常见智能望远镜的传感器和滤镜曲线
-- **去除绿色偏色**，强度根据你的图片测量
+## 程序一览
 
-**净化**
-- 使用已安装的程序或 SmartAstro 自带的方法进行 **锐化**、**降噪** 和 **去星**
-- **全部比较** 会用推荐数值运行每个已安装的工具，并把结果并排显示
+<p align="center"><img src="images/screens/main_window.jpg" alt="主窗口：左侧是阶段、步骤和选项，中间是图片，右侧是每一步的快照。" width="100%"><br><sub>主窗口：左侧是阶段、步骤和选项，中间是图片，右侧是每一步的快照。</sub></p>
 
-**拉伸、颜色和精修**
-- **SmartMask 拉伸**：根据天体类型拉伸亮度，星系和暗弱星云与明亮发射星云的处理方式不同
-- **曲线**、**饱和度**、**色彩偏移**，以及适用于双窄带和窄带数据的 **哈勃风格**
-- **局部对比度**、**去除雾感**、**星云通透度**
-- 使用内置 AI 模型的 **精细降噪**
-- **恢复星点**，可单独调整大小和亮度
+<table>
+  <tr>
+    <td width="42%" align="center"><img src="images/screens/auto_workflow.jpg" alt="自动流程：选择文件或文件夹、设置、输出，然后开始。" width="100%"><br><sub>自动流程：选择文件或文件夹、设置、输出，然后开始。</sub></td>
+    <td width="58%" align="center"><img src="images/screens/step_hubble.jpg" alt="每个步骤及其选项：这里是哈勃风格在宽带图片和双波段图片上的效果。" width="100%"><br><sub>每个步骤及其选项：这里是哈勃风格在宽带图片和双波段图片上的效果。</sub></td>
+  </tr>
+</table>
 
-**输出**
-- 导出为 **JPG**、**PNG（16 位）**、**TIFF（16 位）** 或 **FITS（32 位）**
-- 可直接分享的 **前后对比图** 和包含全部步骤的 **流程图**
-- 可在图片中绘制天体名称、坐标网格、比例尺和信息框
+## 视频教程
 
-**通用功能**
-- 每一步都有 **快照**，支持 **A/B 对比**，以及缩放联动的独立 **比较窗口**
-- **自动流程** 可处理单张图片、多个文件或整个文件夹。属于同一目标的滤镜文件会合成一张图片。
-- 保存自己的 **工作流程** 并设为常用
-- 可 **离线** 使用。只有确定位置和颜色校准需要联网。
-- 界面支持 **英语、德语、法语、西班牙语和中文**
+观看中文教程：
 
-## 为什么选择 SmartAstro？
+<p align="center"><a href="https://youtu.be/zb8JPsiSv_g"><img src="https://img.youtube.com/vi/zb8JPsiSv_g/hqdefault.jpg" alt="SmartAstro tutorial (中文)" width="560"></a></p>
 
-| 常规做法 | 使用 SmartAstro |
-|---|---|
-| 多个程序，各有各的操作方式 | 一个程序，从叠加图到导出路线清晰 |
-| 需要自己知道每一步何时做 | 六个阶段，顺序合理，每一步都有说明 |
-| 凭感觉调数值 | 每一步都测量你的图片并给出推荐数值 |
-| 到最后才发现某一步把图片弄坏了 | 每一步都有快照、A/B 对比和撤销 |
-| 试用多个工具非常耗时 | “全部比较”：每个工具以最佳数值并排显示 |
-| 每张图片都要手动处理 | 自动流程可处理整个文件夹 |
+所有语言的教程（英文讲解，带字幕）：
 
-## 使用方法
+<table>
+  <tr>
+    <td align="center"><a href="https://youtu.be/HTxfF79EB7w"><img src="https://img.youtube.com/vi/HTxfF79EB7w/mqdefault.jpg" alt="English" width="160"><br><b>English</b></a></td>
+    <td align="center"><a href="https://youtu.be/XkSazzmgAPA"><img src="https://img.youtube.com/vi/XkSazzmgAPA/mqdefault.jpg" alt="Deutsch" width="160"><br><b>Deutsch</b></a></td>
+    <td align="center"><a href="https://youtu.be/nFDTIHkG5go"><img src="https://img.youtube.com/vi/nFDTIHkG5go/mqdefault.jpg" alt="Español" width="160"><br><b>Español</b></a></td>
+    <td align="center"><a href="https://youtu.be/S-uC6BMohxE"><img src="https://img.youtube.com/vi/S-uC6BMohxE/mqdefault.jpg" alt="Français" width="160"><br><b>Français</b></a></td>
+    <td align="center"><a href="https://youtu.be/zb8JPsiSv_g"><img src="https://img.youtube.com/vi/zb8JPsiSv_g/mqdefault.jpg" alt="中文" width="160"><br><b>中文</b></a></td>
+  </tr>
+</table>
 
-1. **打开** 叠加好的图片（FITS、TIFF、PNG 或 JPG）。同一天体的多个滤镜文件可以一起打开。
-2. 依次完成 **准备 → 校准 → 净化 → 拉伸 → 颜色 → 精修** 各阶段。每一步点击 **执行**；如果图片不需要这一步，点击 **跳过**。
-3. 对某一步不满意？调整滑块后重新执行，或点击之前的快照返回。
-4. 点击右上角的 **保存结果**，或使用 **输出** 菜单生成前后对比图和流程图。
+## 文档
 
-也可以点击菜单栏中的 **✦ 自动流程**，选择文件或文件夹，让 SmartAstro 全部自动完成。
+**快速指南** 用几页篇幅介绍首次启动、自动流程和逐步处理。**手册** 解释每个菜单、每个步骤和每个滑块。
 
-## 推荐的附加程序
+| 语言 | 快速指南 | 手册 |
+|---|---|---|
+| English | [网页](docs/quick-guide/README.md) · [PDF](docs/pdf/SmartAstro_Quick_Guide_EN.pdf) | [网页](docs/manual/MANUAL_en.md) · [PDF](docs/pdf/SmartAstro_Manual_EN.pdf) |
+| Deutsch | [网页](docs/quick-guide/QUICK_GUIDE_de.md) · [PDF](docs/pdf/SmartAstro_Quick_Guide_DE.pdf) | [网页](docs/manual/MANUAL_de.md) · [PDF](docs/pdf/SmartAstro_Manual_DE.pdf) |
+| Español | [网页](docs/quick-guide/QUICK_GUIDE_es.md) · [PDF](docs/pdf/SmartAstro_Quick_Guide_ES.pdf) | [网页](docs/manual/MANUAL_es.md) · [PDF](docs/pdf/SmartAstro_Manual_ES.pdf) |
+| Français | [网页](docs/quick-guide/QUICK_GUIDE_fr.md) · [PDF](docs/pdf/SmartAstro_Quick_Guide_FR.pdf) | [网页](docs/manual/MANUAL_fr.md) · [PDF](docs/pdf/SmartAstro_Manual_FR.pdf) |
+| **中文** | [网页](docs/quick-guide/QUICK_GUIDE_zh.md) · [PDF](docs/pdf/SmartAstro_Quick_Guide_ZH.pdf) | [网页](docs/manual/MANUAL_zh.md) · [PDF](docs/pdf/SmartAstro_Manual_ZH.pdf) |
 
-SmartAstro 可以独立使用。如果安装了以下程序，SmartAstro 会在首次启动时找到它们，并在相应步骤中作为附加工具提供（**设置 → 外部程序**）：
+## 下载与首次启动
+
+1. 从 **[最新版本](../../releases/latest)** 下载 `SmartAstro.exe`。
+2. 双击即可启动，无需安装。
+3. 选择你的语言。之后 SmartAstro 会自动查找下面列出的可选程序。
+
+> **Windows SmartScreen：** SmartAstro 是免费软件，没有使用付费证书签名。如果 Windows 显示 *“Windows 已保护你的电脑”*，请点击 **更多信息**，然后点击 **仍要运行**。
+
+### 系统要求
+
+- Windows 10 或 11，64 位，建议 16 GB 内存，屏幕 1600 × 900 或更高
+- 来自智能望远镜或其他相机的叠加图片（FITS、TIFF、PNG、JPG）：RGB、双波段、双双波段或单滤镜文件
+- 只有确定位置和颜色校准需要联网；使用可选的离线星表时，确定位置无需联网
+
+### 可选的附加程序
+
+SmartAstro 可以独立工作。如果安装了以下程序之一，它会在相应步骤中作为额外工具提供（**设置 › 外部程序**）：
 
 | 程序 | 用途 | 价格 |
 |---|---|---|
-| [GraXpert](https://github.com/Steffenhir/GraXpert/releases) | 去除梯度、降噪、锐化 | 免费 |
-| [RC Astro](https://www.rc-astro.com)（BlurXTerminator、NoiseXTerminator、StarXTerminator） | 锐化、降噪、去星 | 付费 |
+| [GraXpert](https://github.com/Steffenhir/GraXpert/releases) | 去除渐变、降噪、锐化 | 免费 |
+| [RC Astro (BlurXTerminator, NoiseXTerminator, StarXTerminator)](https://www.rc-astro.com) | 锐化、降噪、去除星点 | 付费 |
 | [Cosmic Clarity](https://www.setiastro.com/cosmic-clarity) | 锐化、降噪 | 免费 |
-| [StarNet](https://www.starnetastro.com) | 去星 | 免费 |
+| [StarNet](https://www.starnetastro.com) | 去除星点 | 免费 |
 
-这些程序不属于 SmartAstro，也不随附提供，适用其各自的许可协议。
+这些程序不属于 SmartAstro，适用其各自的许可。
 
-## 系统要求
+## 反馈与支持
 
-- **Windows 10 或 11，64 位**
-- **内存：** 建议 16 GB
-- **屏幕：** 建议 1600 × 900 或更高
-- **输入：** 来自智能望远镜或其他相机的叠加图片：RGB、双窄带、双双窄带或单独的滤镜文件
-- **网络：** 仅在确定位置和颜色校准时需要
+- 发现错误或有想法？请提交 **[issue](../../issues/new/choose)**，并附上日志文件（**设置 › 打开日志文件**）。
+- 联系方式：**starlog.developer@gmail.com**
 
-## 安装
+SmartAstro 凝聚了无数个夜晚和周末。如果它对你的图片有帮助，欢迎支持：
 
-1. 在 [Releases](../../releases/latest) 下载最新版本
-2. 运行 `SmartAstro.exe`，无需安装
-3. 首次启动时选择语言，之后 SmartAstro 会自动查找附加程序
+<p align="center"><a href="https://ko-fi.com/skorpid"><img src="images/kofi.png" alt="Ko-fi" height="44"></a></p>
 
-> Windows 有时会对新程序显示 SmartScreen 警告。点击“更多信息 → 仍要运行”即可启动 SmartAstro。
+我的其他作品：[Quick Hubble Creator (QHC)](https://github.com/StarLog-Skorpid/Quick-Hubble-Creator---QHC)，从窄带数据到哈勃风格。
 
-SmartAstro 每隔几天会检查是否有新版本。你也可以随时在 **设置 → 检查更新** 中手动检查。
+## 许可与致谢
 
-## 许可
+SmartAstro **免费，但不开源**；源代码不公开。你可以免费将发布的程序用于个人、非商业用途。详情：[LICENSE.txt](LICENSE.txt)。你创作的图片归你所有。
 
-SmartAstro **免费**，但 **不开源**。所有权利归 Benjamin Bender 所有。发布的程序可免费用于个人非商业用途。未经我的许可，不得复制、修改、再分发或出售本程序或其代码。详情见 [LICENSE.txt](LICENSE.txt)。所使用的第三方组件见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。你用 SmartAstro 制作的图片归你所有。
+第三方组件和数据（Gaia DR3 星表 CC BY 4.0、OpenNGC CC BY-SA 4.0、SCUNet、Qt for Python、字体等）：[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。各版本更新：[CHANGELOG.md](CHANGELOG.md)。
 
-## 支持与联系
+---
 
-这个程序凝聚了无数个夜晚和周末，以及我自己投入的大量资金。如果 SmartAstro 对你的图片有帮助，欢迎支持这个项目以及我的其他项目：
-
-[![Support me on Ko-fi](images/kofi.png)](https://ko-fi.com/skorpid)
-
-反馈、想法和错误报告：**starlog.developer@gmail.com**，或在 GitHub 上提交 [issue](../../issues)。
-
-我的另一个程序：[Quick Hubble Creator (QHC)](https://github.com/StarLog-Skorpid/Quick-Hubble-Creator---QHC)，从窄带数据到哈勃风格。
-
-*SmartAstro，作者 Benjamin Bender*
+<p align="center"><sub>SmartAstro · 由 Benjamin Bender 用 ✦ 制作</sub></p>
