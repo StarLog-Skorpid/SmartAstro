@@ -357,7 +357,7 @@ Separa las estrellas de la nebulosa. Así la nebulosa se puede trabajar con más
 Hace visible la imagen en bruto casi negra aclarando sus partes oscuras. El paso más importante.  
 *Término técnico: Stretch*
 
-**Herramientas:** **SmartMask-GHS** · **Estiramiento equilibrado** · **Estiramiento híbrido** · **Estiramiento de medios tonos** · **Comparar todos**
+**Herramientas:** **SmartStretch** · **Estiramiento equilibrado** · **Estiramiento híbrido** · **Estiramiento de medios tonos** · **Comparar todos**
 
 **Controles:**
 
@@ -371,7 +371,7 @@ Hace visible la imagen en bruto casi negra aclarando sus partes oscuras. El paso
 - **Brillo de los núcleos**: Qué tan claras quedan las partes más brillantes del objeto. A la izquierda se conserva más detalle en el centro.
 - **Color en el objeto**: A la derecha más intenso, a la izquierda más suave. El ajuste automático evita que la imagen resulte chillona.
 - **Extensiones débiles**: Las partes muy débiles unidas al objeto (colas de marea, brazos exteriores, una pluma tenue) se realzan suavemente como un brillo uniforme. El cielo vacío no cambia. 0 = desactivado.
-- **Base lechosa**: Coloca las estructuras de SmartGHS sobre la base suave y lechosa del estirado Hybrid. Solo el brillo a gran escala viene de Hybrid; las estructuras finas, los colores y el grano siguen siendo de SmartGHS. 0 = desactivado, 1 = base igual que Hybrid.
+- **Base lechosa**: Coloca las estructuras de SmartStretch sobre la base suave y lechosa del estirado Hybrid. Solo el brillo a gran escala viene de Hybrid; las estructuras finas, los colores y el grano siguen siendo de SmartStretch. 0 = desactivado, 1 = base igual que Hybrid.
 - **Máscara más pequeña / más grande**
 - **Mostrar la máscara sobre la imagen**
 

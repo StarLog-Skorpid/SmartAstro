@@ -357,7 +357,7 @@ Sépare les étoiles de la nébuleuse. La nébuleuse peut alors être travaillé
 Rend visible l'image brute presque noire en éclaircissant ses parties sombres. L'étape la plus importante.  
 *Terme technique: Stretch*
 
-**Outils:** **SmartMask-GHS** · **Étirement équilibré** · **Étirement hybride** · **Étirement des tons moyens** · **Tout comparer**
+**Outils:** **SmartStretch** · **Étirement équilibré** · **Étirement hybride** · **Étirement des tons moyens** · **Tout comparer**
 
 **Commandes:**
 
@@ -371,7 +371,7 @@ Rend visible l'image brute presque noire en éclaircissant ses parties sombres. 
 - **Luminosité des cœurs**: Luminosité des parties les plus claires de l'objet. À gauche, plus de détails sont gardés au centre.
 - **Couleur dans l'objet**: À droite plus intense, à gauche plus calme. Le réglage automatique évite une image criarde.
 - **Extensions faibles**: Les parties très faibles reliées à l'objet (queues de marée, bras extérieurs, panache ténu) sont légèrement rehaussées comme une lueur douce. Le ciel vide reste tel quel. 0 = désactivé.
-- **Fond laiteux**: Pose les structures de SmartGHS sur le fond doux et laiteux de l'étirement Hybrid. Seule la luminosité à grande échelle vient de Hybrid ; les structures fines, les couleurs et le grain restent ceux de SmartGHS. 0 = désactivé, 1 = fond entièrement comme Hybrid.
+- **Fond laiteux**: Pose les structures de SmartStretch sur le fond doux et laiteux de l'étirement Hybrid. Seule la luminosité à grande échelle vient de Hybrid ; les structures fines, les couleurs et le grain restent ceux de SmartStretch. 0 = désactivé, 1 = fond entièrement comme Hybrid.
 - **Masque plus petit / plus grand**
 - **Afficher le masque sur l'image**
 

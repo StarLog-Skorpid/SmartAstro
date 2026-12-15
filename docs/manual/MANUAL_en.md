@@ -357,7 +357,7 @@ Separates the stars from the nebula. The nebula can then be worked on more stron
 Makes the almost black raw picture visible by brightening its dark parts. The most important step.  
 *Technical term: Stretch*
 
-**Tools:** **SmartMask-GHS** · **Balanced stretch** · **Hybrid stretch** · **Midtone stretch** · **Compare all**
+**Tools:** **SmartStretch** · **Balanced stretch** · **Hybrid stretch** · **Midtone stretch** · **Compare all**
 
 **Controls:**
 
@@ -371,7 +371,7 @@ Makes the almost black raw picture visible by brightening its dark parts. The mo
 - **Brightness of the cores**: How bright the brightest parts of the object become. Left keeps more detail in the centre.
 - **Colour in the object**: Right stronger, left calmer. The automatic setting keeps the picture from becoming garish.
 - **Faint extensions**: Very faint parts that hang on the object (tidal tails, outer arms, a faint plume) are lifted gently as a smooth glow. The empty sky stays as it is. 0 = off.
-- **Milky ground**: Lays the structures of SmartGHS on the soft, milky ground of the Hybrid stretch. Only the large-scale brightness comes from Hybrid; fine structures, colours and grain stay those of SmartGHS. 0 = off, 1 = ground fully as Hybrid.
+- **Milky ground**: Lays the structures of SmartStretch on the soft, milky ground of the Hybrid stretch. Only the large-scale brightness comes from Hybrid; fine structures, colours and grain stay those of SmartStretch. 0 = off, 1 = ground fully as Hybrid.
 - **Mask smaller / larger**
 - **Show mask on the picture**
 

@@ -357,7 +357,7 @@ Trennt die Sterne vom Nebel. Der Nebel kann dann kräftiger bearbeitet werden; d
 Macht das fast schwarze Rohbild sichtbar, indem dunkle Bereiche aufgehellt werden. Der wichtigste Schritt.  
 *Fachbegriff: Stretch*
 
-**Werkzeuge:** **SmartMask-GHS** · **Ausgewogener Stretch** · **Hybrid-Stretch** · **Mitteltöne-Stretch** · **Vergleiche alle**
+**Werkzeuge:** **SmartStretch** · **Ausgewogener Stretch** · **Hybrid-Stretch** · **Mitteltöne-Stretch** · **Vergleiche alle**
 
 **Bedienelemente:**
 
@@ -371,7 +371,7 @@ Macht das fast schwarze Rohbild sichtbar, indem dunkle Bereiche aufgehellt werde
 - **Helligkeit der Kerne**: So hell werden die hellsten Stellen des Objekts. Links bleibt mehr Zeichnung in der Mitte.
 - **Farbe im Objekt**: Rechts kräftiger, links ruhiger. Die Automatik stellt sie so ein, dass das Bild nicht zu bunt wird.
 - **Schwache Ausläufer**: Sehr schwache Teile, die am Objekt hängen (Gezeitenschweife, äußere Arme, ein schwacher Ausläufer), werden als sanfter Schimmer leicht angehoben. Der leere Himmel bleibt, wie er ist. 0 = aus.
-- **Milchiger Grundton**: Legt die Strukturen von SmartGHS auf den weichen, milchigen Grundton des Hybrid-Streckens. Nur die großflächige Helligkeit kommt von Hybrid, feine Strukturen, Farben und Körnung bleiben von SmartGHS. 0 = aus, 1 = Grundton ganz wie Hybrid.
+- **Milchiger Grundton**: Legt die Strukturen von SmartStretch auf den weichen, milchigen Grundton des Hybrid-Streckens. Nur die großflächige Helligkeit kommt von Hybrid, feine Strukturen, Farben und Körnung bleiben von SmartStretch. 0 = aus, 1 = Grundton ganz wie Hybrid.
 - **Maske kleiner / größer**
 - **Maske im Bild zeigen**
 
