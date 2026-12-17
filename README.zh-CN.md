@@ -87,7 +87,7 @@ SmartAstro 用六个阶段带你从叠加图走到成片。每一步都会测量
 
 <p align="center"><a href="https://youtu.be/zb8JPsiSv_g"><img src="https://img.youtube.com/vi/zb8JPsiSv_g/hqdefault.jpg" alt="SmartAstro tutorial (中文)" width="560"></a></p>
 
-所有语言的教程（英文讲解，带字幕）：
+所有语言的教程：
 
 <table>
   <tr>
