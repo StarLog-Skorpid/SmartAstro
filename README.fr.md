@@ -87,7 +87,7 @@ Voir le tutoriel en français :
 
 <p align="center"><a href="https://youtu.be/S-uC6BMohxE"><img src="https://img.youtube.com/vi/S-uC6BMohxE/hqdefault.jpg" alt="SmartAstro tutorial (Français)" width="560"></a></p>
 
-Le tutoriel dans toutes les langues (texte anglais avec sous-titres) :
+Le tutoriel dans toutes les langues:
 
 <table>
   <tr>
