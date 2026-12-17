@@ -87,7 +87,7 @@ Watch the tutorial in English:
 
 <p align="center"><a href="https://youtu.be/HTxfF79EB7w"><img src="https://img.youtube.com/vi/HTxfF79EB7w/hqdefault.jpg" alt="SmartAstro tutorial (English)" width="560"></a></p>
 
-The tutorial in every language (English text with subtitles):
+The tutorial in every language:
 
 <table>
   <tr>
