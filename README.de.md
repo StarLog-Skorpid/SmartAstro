@@ -87,7 +87,7 @@ Das Tutorial auf Deutsch ansehen:
 
 <p align="center"><a href="https://youtu.be/XkSazzmgAPA"><img src="https://img.youtube.com/vi/XkSazzmgAPA/hqdefault.jpg" alt="SmartAstro tutorial (Deutsch)" width="560"></a></p>
 
-Das Tutorial in allen Sprachen (englischer Text mit Untertiteln):
+Das Tutorial in allen Sprachen:
 
 <table>
   <tr>
