@@ -3,6 +3,63 @@
 All notable changes to SmartAstro. Downloads: [Releases](../../releases).
 Version numbers: `1.<month>.<year>` plus a letter for each further release of that month (for example 1.12.26b).
 
+## 1.12.26k · December 2026
+
+### New
+- **SyQon notice:** when you choose SyQon, a short notice explains what to expect. It appears in both menus where SyQon can be chosen, and **Don't show again** turns it off.
+- **Open Labels settings** is now available in **Export** and in **Blend In**.
+
+### Improved
+- **Filter choice** is now detected right away.
+- **Labels move live** in the preview while you change the label settings.
+
+### Changed
+- **New default for saving:** JPG, full resolution, quality 100. A choice you saved yourself is kept.
+
+## 1.12.26j · December 2026
+
+### Fixed
+- **Older computers:** after one failed attempt on the graphics card (GPU), the GPU could stay blocked for all later edits, because the failure was wrongly saved. This is fixed, so SmartAstro should run faster again on older systems.
+
+### Known issue
+- **SyQon star removal** can still leave a colourful mess. A fix is in progress.
+
+## 1.12.26i · December 2026
+
+### New
+- **SyQon** can now be used for deconvolution, denoise and star removal.
+- **Gaia DR3 XP spectra** can be downloaded for even faster offline colour calibration (SPCC).
+
+### Changed
+- **No automatic star removal before stretching** any more. SmartAstro now only shows a warning.
+- **Daily check for updates.** You can turn it off in the settings (not recommended).
+- **Folders with "…_SmartAstro" files:** before, such folders were always skipped so the same data was not processed twice. Now a folder is only skipped if it holds both original and already processed files. A folder with only "…_SmartAstro" files can be processed normally.
+- The clean-up after StarXTerminator and StarNet (see 1.12.26h) had a bug and is switched off for now. It will come back once it is fixed.
+
+## 1.12.26h · December 2026
+
+### New
+- **Clean-up after StarXTerminator:** a new step removes left-over spots, especially around bright stars. It is not perfect yet, and more improvements are coming. If odd spots remain, compare with the StarNet result.
+- **"Reddit" format** for before/after pictures, made for smartphones.
+- **Flip and rotate.** This can take longer late in the workflow, because all snapshots are recalculated to match the new orientation.
+
+### Improved
+- Object names in the workflow picture now follow the settings of the **Object names** dialog.
+
+### Changed
+- **Fine noise reduction** now comes after reuniting the stars in the standard workflow. You can still change the order as you like.
+
+### Fixed
+- **Plate solving** could cause problems when run twice.
+
+## 1.12.26g · December 2026
+
+### Improved
+- **GraXpert sharpening** is now gentler on stars and leaves less coloured stars. More improvements will follow after further testing.
+
+### Changed
+- **StarXTerminator** tile overlap raised from 0.2 to 0.4. Automatic detection of the best value will come in one of the next updates.
+
 ## 1.12.26f · December 2026
 
 ### New
