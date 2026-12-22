@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-C2A061?style=for-the-badge&labelColor=1C1A17&logo=windows&logoColor=EDE8DF" alt="Windows: 10 | 11">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Version-1.12.26b-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Version: 1.12.26b"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Version-1.12.26m-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Version: 1.12.26b"></a>
   <a href="LICENSE.txt"><img src="https://img.shields.io/badge/Licence-Freeware-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Licence: Freeware"></a>
   <img src="https://img.shields.io/badge/UI-5%20languages-C2A061?style=for-the-badge&labelColor=1C1A17" alt="UI: 5 languages">
   <a href="https://ko-fi.com/skorpid"><img src="https://img.shields.io/badge/Ko--fi-Support-C2A061?style=for-the-badge&labelColor=1C1A17&logo=kofi&logoColor=EDE8DF" alt="Ko-fi: Support"></a>
