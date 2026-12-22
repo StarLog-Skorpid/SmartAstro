@@ -2,10 +2,11 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-C2A061?style=for-the-badge&labelColor=1C1A17&logo=windows&logoColor=EDE8DF" alt="Windows: 10 | 11">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Version-1.12.26m-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Version: 1.12.26b"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Version-1.12.26m-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Version: 1.12.26m"></a>
   <a href="LICENSE.txt"><img src="https://img.shields.io/badge/Licence-Freeware-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Licence: Freeware"></a>
   <img src="https://img.shields.io/badge/UI-5%20languages-C2A061?style=for-the-badge&labelColor=1C1A17" alt="UI: 5 languages">
   <a href="https://ko-fi.com/skorpid"><img src="https://img.shields.io/badge/Ko--fi-Support-C2A061?style=for-the-badge&labelColor=1C1A17&logo=kofi&logoColor=EDE8DF" alt="Ko-fi: Support"></a>
+  <a href="https://www.youtube.com/channel/UCGOrtlfMUdV2VVwo3ImWC7w"><img src="https://img.shields.io/badge/YouTube-Tutorials-C2A061?style=for-the-badge&labelColor=1C1A17&logo=youtube&logoColor=EDE8DF" alt="YouTube: Tutorials"></a>
 </p>
 
 <h3 align="center">Turn the stacked pictures of your smart telescope into finished astrophotos.</h3>
@@ -21,6 +22,12 @@
 </p>
 
 <p align="center">🌐 <b>English</b> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.zh-CN.md">中文</a></p>
+
+<table align="center">
+  <tr>
+    <td align="center"><br><b>▶ New to SmartAstro? Watch the tutorials on YouTube.</b><br>They show every click, from the first start to the finished picture. More tutorials are on the way.<br><br><a href="https://www.youtube.com/channel/UCGOrtlfMUdV2VVwo3ImWC7w"><img src="https://img.shields.io/badge/YouTube-SmartAstro%20channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="SmartAstro channel on YouTube" height="36"></a><br><br></td>
+  </tr>
+</table>
 
 ---
 
@@ -81,13 +88,34 @@ SmartAstro leads you from the stack to the finished picture in six phases. Every
   </tr>
 </table>
 
+## Blend In
+
+**Blend In** in the menu bar mixes two versions of your picture into one, with a soft transition. For example, you can blend a strongly processed nebula core into a calm sky, or let the natural colours flow into the Hubble look.
+
+<table>
+  <tr>
+    <td width="58%" align="center"><img src="images/screens/blend_in.jpg" alt="The Blend In window: pictures, direction, transition, view and output on the left, the live preview on the right." width="100%"><br><sub>The Blend In window: drag the line right in the picture to move the transition.</sub></td>
+    <td width="42%" align="center"><img src="images/screens/blend_in_result.jpg" alt="The finished blend of the Rosette Nebula with info box and signature." width="100%"><br><sub>The finished blend: Rosette Nebula, starless on the left, Hubble look with stars on the right.</sub></td>
+  </tr>
+</table>
+
+1. **Pictures:** choose any two snapshots as A and B, and swap them with one click.
+2. **Direction:** let the transition run in one of eight directions, or in a circle around a point you choose.
+3. **Transition:** set **Position**, **Soft edge**, **Strength** and **Balance** with the sliders. You can also drag the line and the soft edge right in the picture.
+4. **View:** switch between **Blend**, **Only A**, **Only B** and **Mask**.
+5. **Output:** save as JPG, PNG or TIFF, with signature and info box if you like.
+
+Your snapshots are not changed; the blend is saved as a new file.
+
 ## Video tutorials
 
-Watch the tutorial in English:
+**All tutorials are on the [SmartAstro YouTube channel](https://www.youtube.com/channel/UCGOrtlfMUdV2VVwo3ImWC7w).** The Quick Guide below is the best place to start. The series continues with single topics such as editing your workflow, the Auto workflow and Blend In, and more tutorials will follow. **[Subscribe to the channel](https://www.youtube.com/channel/UCGOrtlfMUdV2VVwo3ImWC7w?sub_confirmation=1)** so you don't miss a new one.
+
+Watch the Quick Guide in English:
 
 <p align="center"><a href="https://youtu.be/HTxfF79EB7w"><img src="https://img.youtube.com/vi/HTxfF79EB7w/hqdefault.jpg" alt="SmartAstro tutorial (English)" width="560"></a></p>
 
-The tutorial in every language:
+The Quick Guide in every language:
 
 <table>
   <tr>
@@ -135,13 +163,13 @@ SmartAstro works on its own. If one of these programs is installed, it is offere
 | [RC Astro (BlurXTerminator, NoiseXTerminator, StarXTerminator)](https://www.rc-astro.com) | Sharpen, reduce noise, remove stars | paid |
 | [Cosmic Clarity](https://www.setiastro.com/cosmic-clarity) | Sharpen, reduce noise | free |
 | [StarNet](https://www.starnetastro.com) | Remove stars | free |
+| [SyQon Studio](https://syqon.eu) | Sharpen, reduce noise, remove stars | free basic models, others paid |
 
 These programs are not part of SmartAstro and come with their own licences.
 
 ## Feedback and support
 
-- Found a bug or have an idea? Open an **[issue](../../issues/new/choose)**. Please attach the log file (**Settings › Open log file**).
-- Contact: **starlog.developer@gmail.com**
+- Found a bug or have an idea? **[Send me an email](mailto:starlog.developer@gmail.com?subject=SmartAstro%20feedback)**: **starlog.developer@gmail.com**. Please attach the log file (**Settings › Open log file**).
 
 SmartAstro holds countless evenings and weekends. If it helps you with your pictures, I am glad about your support:
 
