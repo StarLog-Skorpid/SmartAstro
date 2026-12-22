@@ -171,7 +171,7 @@ These programs are not part of SmartAstro and come with their own licences.
 
 - Found a bug or have an idea? **[Send me an email](mailto:starlog.developer@gmail.com?subject=SmartAstro%20feedback)**: **starlog.developer@gmail.com**. Please attach the log file (**Settings › Open log file**).
 
-SmartAstro holds countless evenings and weekends. If it helps you with your pictures, I am glad about your support:
+SmartAstro holds countless evenings and weekends. If it helps you with your pictures, I am glad about your support (just click the little cup):
 
 <p align="center"><a href="https://ko-fi.com/skorpid"><img src="images/kofi.png" alt="Ko-fi" height="44"></a></p>
 
