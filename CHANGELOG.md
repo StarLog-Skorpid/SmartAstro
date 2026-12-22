@@ -6,7 +6,7 @@ Version numbers: `1.<month>.<year>` plus a letter for each further release of th
 ## 1.12.26k · December 2026
 
 ### New
-- **SyQon notice:** when you choose SyQon, a short notice explains what to expect. It appears in both menus where SyQon can be chosen, and **Don't show again** turns it off.
+- **SyQon notice:** when you choose SyQon for star removal, a short notice explains what to expect and **Don't show again** turns it off.
 - **Open Labels settings** is now available in **Export** and in **Blend In**.
 
 ### Improved
