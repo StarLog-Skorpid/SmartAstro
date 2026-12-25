@@ -3,6 +3,11 @@
 All notable changes to SmartAstro. Downloads: [Releases](../../releases).
 Version numbers: `1.<month>.<year>` plus a letter for each further release of that month (for example 1.12.26b).
 
+## 1.12.26o · December 2026
+
+### Improved
+- **Add Hα colour:** the Hα blending has been refined a little further, based on user feedback.
+
 ## 1.12.26n · December 2026
 
 ### New
