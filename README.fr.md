@@ -2,10 +2,11 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-C2A061?style=for-the-badge&labelColor=1C1A17&logo=windows&logoColor=EDE8DF" alt="Windows: 10 | 11">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Version-1.12.26b-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Version: 1.12.26b"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Version-1.12.26n-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Version: 1.12.26n"></a>
   <a href="LICENSE.txt"><img src="https://img.shields.io/badge/License-Freeware-C2A061?style=for-the-badge&labelColor=1C1A17" alt="License: Freeware"></a>
   <img src="https://img.shields.io/badge/UI-5%20langues-C2A061?style=for-the-badge&labelColor=1C1A17" alt="UI: 5 langues">
   <a href="https://ko-fi.com/skorpid"><img src="https://img.shields.io/badge/Ko--fi-Soutenir-C2A061?style=for-the-badge&labelColor=1C1A17&logo=kofi&logoColor=EDE8DF" alt="Ko-fi: Soutenir"></a>
+  <a href="https://www.youtube.com/channel/UCGOrtlfMUdV2VVwo3ImWC7w"><img src="https://img.shields.io/badge/YouTube-Tutoriels-C2A061?style=for-the-badge&labelColor=1C1A17&logo=youtube&logoColor=EDE8DF" alt="YouTube"></a>
 </p>
 
 <h3 align="center">Transformez les images empilées de votre télescope intelligent en astrophotos terminées.</h3>
@@ -21,6 +22,12 @@
 </p>
 
 <p align="center">🌐 <a href="README.md">English</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <b>Français</b> · <a href="README.zh-CN.md">中文</a></p>
+
+<table align="center">
+  <tr>
+    <td align="center"><br><b>▶ Vous découvrez SmartAstro ? Regardez les tutoriels sur YouTube.</b><br>Ils montrent chaque clic, du premier démarrage à l'image terminée. D'autres tutoriels suivront.<br><br><a href="https://www.youtube.com/channel/UCGOrtlfMUdV2VVwo3ImWC7w"><img src="https://img.shields.io/badge/YouTube-Cha%C3%AEne%20SmartAstro-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Chaîne SmartAstro sur YouTube" height="36"></a><br><br></td>
+  </tr>
+</table>
 
 ---
 
@@ -68,6 +75,14 @@ SmartAstro vous mène de l'empilement à l'image terminée en six phases. Chaque
     <td width="50%" valign="top"><b>⧉ Instantanés et comparaison A/B</b><br>Chaque étape est conservée : comparer, revenir, annuler, fenêtres de comparaison liées.</td>
     <td width="50%" valign="top"><b>✎ Prêt à partager</b><br>JPG, PNG, TIFF, FITS, noms des objets, signature, encadré d'informations, images avant/après et du flux de travail.</td>
   </tr>
+  <tr>
+    <td width="50%" valign="top"><b>▷ Processing Clip</b><br>Le chemin de l'empilement à l'image terminée dans un court clip aux transitions douces, en MP4 ou GIF à partager.</td>
+    <td width="50%" valign="top"><b>✶ Des étoiles plus fines</b><br>Les étoiles reviennent avec une netteté discrète et des halos atténués. Un contrôle évite les anneaux et les trous sombres.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>❋ Hα pour les galaxies</b><br>Deux empilements de la même galaxie, par exemple Seestar IRCUT et LP ? <b>Ajouter le Hα</b> fait ressortir les régions rouges de formation d'étoiles dans l'image naturelle, aussi discrètement que vous le souhaitez.</td>
+    <td width="50%" valign="top"><b>⇩ Ouvre vos fichiers</b><br>FITS, fichiers PixInsight (XISF), TIFF, PNG et JPG, un seul ou plusieurs à la fois, aussi par glisser-déposer.</td>
+  </tr>
 </table>
 
 ## Aperçu du programme
@@ -81,13 +96,34 @@ SmartAstro vous mène de l'empilement à l'image terminée en six phases. Chaque
   </tr>
 </table>
 
+## Fondu
+
+**Fondu**, dans la barre de menus, mélange deux versions de votre image en une seule, avec une transition douce. Vous pouvez par exemple fondre le cœur très travaillé d'une nébuleuse dans un ciel calme, ou faire passer les couleurs naturelles au look Hubble.
+
+<table>
+  <tr>
+    <td width="58%" align="center"><img src="images/screens/blend_in.jpg" alt="La fenêtre Fondu : à gauche images, direction, transition, affichage et sortie, à droite l'aperçu en direct." width="100%"><br><sub>La fenêtre Fondu (ici en anglais) : faites glisser la ligne directement dans l'image pour déplacer la transition.</sub></td>
+    <td width="42%" align="center"><img src="images/screens/blend_in_result.jpg" alt="Le mélange terminé de la nébuleuse de la Rosette avec encadré d'informations et signature." width="100%"><br><sub>Le mélange terminé : nébuleuse de la Rosette, sans étoiles à gauche, look Hubble avec étoiles à droite.</sub></td>
+  </tr>
+</table>
+
+1. **Images :** choisissez deux instantanés quelconques comme A et B, et échangez-les en un clic.
+2. **Direction :** la transition suit l'une des huit directions, ou un cercle autour du point de votre choix.
+3. **Transition :** réglez **Position**, **Bord doux**, **Intensité** et **Équilibre** avec les curseurs. Vous pouvez aussi faire glisser la ligne et le bord doux directement dans l'image.
+4. **Affichage :** passez de **Mélange** à **A seul**, **B seul** ou **Masque**.
+5. **Sortie :** enregistrez en JPG, PNG ou TIFF, avec signature et encadré d'informations si vous le souhaitez.
+
+Vos instantanés ne changent pas ; le mélange est enregistré dans un nouveau fichier.
+
 ## Tutoriels vidéo
 
-Voir le tutoriel en français :
+**Tous les tutoriels se trouvent sur la [chaîne YouTube de SmartAstro](https://www.youtube.com/channel/UCGOrtlfMUdV2VVwo3ImWC7w).** Le mieux est de commencer par le guide rapide ci-dessous. La série continue avec des sujets précis, comme la modification du flux de travail, le flux automatique et le fondu, et d'autres tutoriels suivront. **[Abonnez-vous à la chaîne](https://www.youtube.com/channel/UCGOrtlfMUdV2VVwo3ImWC7w?sub_confirmation=1)** pour n'en manquer aucun.
+
+Voir le guide rapide en français :
 
 <p align="center"><a href="https://youtu.be/S-uC6BMohxE"><img src="https://img.youtube.com/vi/S-uC6BMohxE/hqdefault.jpg" alt="SmartAstro tutorial (Français)" width="560"></a></p>
 
-Le tutoriel dans toutes les langues:
+Le guide rapide dans toutes les langues :
 
 <table>
   <tr>
@@ -122,7 +158,7 @@ Le **Guide rapide** montre en quelques pages le premier démarrage, le flux auto
 ### Configuration requise
 
 - Windows 10 ou 11, 64 bits, 16 Go de mémoire recommandés, écran de 1600 × 900 ou plus
-- Images empilées (FITS, TIFF, PNG, JPG) d'un télescope intelligent ou de tout autre appareil : RVB, bi-bande, double bi-bande ou fichiers à filtre unique
+- Images empilées (FITS, XISF, TIFF, PNG, JPG) d'un télescope intelligent ou de tout autre appareil : RVB, bi-bande, double bi-bande ou fichiers à filtre unique
 - Internet uniquement pour trouver la position et la calibration des couleurs ; avec le catalogue d'étoiles hors ligne facultatif, la position se trouve aussi sans internet
 
 ### Programmes complémentaires facultatifs
@@ -135,13 +171,14 @@ SmartAstro fonctionne seul. Si l'un de ces programmes est installé, il est prop
 | [RC Astro (BlurXTerminator, NoiseXTerminator, StarXTerminator)](https://www.rc-astro.com) | Accentuer, réduire le bruit, retirer les étoiles | payant |
 | [Cosmic Clarity](https://www.setiastro.com/cosmic-clarity) | Accentuer, réduire le bruit | gratuit |
 | [StarNet](https://www.starnetastro.com) | Retirer les étoiles | gratuit |
+| [SyQon Studio](https://syqon.eu) | Accentuer, réduire le bruit, retirer les étoiles | modèles de base gratuits, autres payants |
 
 Ces programmes ne font pas partie de SmartAstro et ont leurs propres licences.
 
 ## Retours et soutien
 
-- Un bug ou une idée ? Ouvrez une **[issue](../../issues/new/choose)**. Joignez le fichier journal, s'il vous plaît (**Réglages › Ouvrir le fichier journal**).
-- Contact : **starlog.developer@gmail.com**
+- Un bug ou une idée ? **[Envoyez-moi un e-mail](mailto:starlog.developer@gmail.com?subject=SmartAstro%20Feedback)** : **starlog.developer@gmail.com**.
+- En cas de bug, cliquez sur **Réglages › Signaler un problème** et joignez le fichier texte créé. Il contient le journal et des informations sur votre PC, mais aucune image.
 
 SmartAstro représente d'innombrables soirées et week-ends. S'il vous aide pour vos images, votre soutien me fera plaisir :
 

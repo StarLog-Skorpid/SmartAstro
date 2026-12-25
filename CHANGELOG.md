@@ -3,6 +3,41 @@
 All notable changes to SmartAstro. Downloads: [Releases](../../releases).
 Version numbers: `1.<month>.<year>` plus a letter for each further release of that month (for example 1.12.26b).
 
+## 1.12.26n · December 2026
+
+### New
+- **Add Hα colour** for galaxies: open two stacks of the same galaxy together, one without and one with a dual-band filter (for example Seestar IRCUT and LP). SmartAstro works on the natural picture and adds the red star-forming regions from the other file. A slider sets the strength; the default is gentle. The step is in **Calibrate** and is greyed out and skipped if only one file is open. Nebulae are left out. In the Auto workflow you choose for each pair whether it becomes one picture or each file is processed on its own.
+- **PixInsight files (XISF)** can now be opened everywhere FITS files can: one or several files, drag and drop, your own stars and the Auto workflow. Saving stays in FITS, TIFF, PNG or JPG.
+- **Processing Clip** in the **Output** menu shows the way from the stack to the finished picture as a short clip with smooth transitions. Save it as MP4 (default) or GIF, 6 to 14 seconds long, with the names of the steps if you like.
+- **Star sharpness:** a new slider when the stars are put back makes them slightly slimmer. SmartAstro checks the picture and limits the strength, so that no rings or dark halos appear.
+- **Reduce halos:** a second new slider gently draws in the glow around bright stars, for example in pictures taken with an LP filter. No star gets darker than its surroundings.
+- **Report a problem** in the **Settings** menu creates a text file with the log and details about your PC, which you can send me by email. It contains no pictures, and nothing is sent automatically.
+
+### Improved
+- **Fine noise reduction** and **SmartGradient** are up to about 3 times as fast, with practically the same result. The gain is smaller for very large pictures and on computers without a fast graphics card.
+- **Averaging several stacks:** stacks taken with the same telescope and filter now count by their exposure time, so 10 hours and 1 hour are weighted 10 : 1. In all other cases, or if the exposure time is missing in the file, the measured noise decides.
+- **Translations:** 73 texts that were still fixed in English or German, mostly messages, are now translated into all five languages.
+
+### Fixed
+- **Averaged IRCUT and LP stacks of a galaxy** are now treated as a picture without a filter. Before, they could get the Hubble look by mistake.
+
+## 1.12.26m · December 2026
+
+### New
+- **One favourite for everything:** a normal workflow or an Auto workflow can now be your favourite. Every new picture and the Auto workflow start with it. **Reset favourite** goes back to the standard.
+- **Choose folder** when you save, load or manage workflows. All three windows use the same folder, and SmartAstro remembers it.
+
+### Changed
+- The standard folders for results, projects and workflows are now named in your language. Existing folders stay as they are.
+
+### Fixed
+- Problems with saving workflows and using them as favourite are solved. Saved Auto workflows now also appear in **Manage workflows**.
+
+## 1.12.26l · December 2026
+
+### New
+- **YouTube button:** a direct link to the channel with the tutorials, which are available in all five languages.
+
 ## 1.12.26k · December 2026
 
 ### New
@@ -11,7 +46,9 @@ Version numbers: `1.<month>.<year>` plus a letter for each further release of th
 
 ### Improved
 - **Filter choice** is now detected right away.
-- **Labels move live** in the preview while you change the label settings.
+- **Blend In:** the lines now move live in the preview while you change the settings.
+- **Next step** now passes over switched-off steps, like the Hubble look for files without a set filter. You can still open them by hand.
+- **Info box and signature** can now be added right after a picture is loaded.
 
 ### Changed
 - **New default for saving:** JPG, full resolution, quality 100. A choice you saved yourself is kept.

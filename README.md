@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-C2A061?style=for-the-badge&labelColor=1C1A17&logo=windows&logoColor=EDE8DF" alt="Windows: 10 | 11">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Version-1.12.26m-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Version: 1.12.26m"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Version-1.12.26n-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Version: 1.12.26n"></a>
   <a href="LICENSE.txt"><img src="https://img.shields.io/badge/Licence-Freeware-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Licence: Freeware"></a>
   <img src="https://img.shields.io/badge/UI-5%20languages-C2A061?style=for-the-badge&labelColor=1C1A17" alt="UI: 5 languages">
   <a href="https://ko-fi.com/skorpid"><img src="https://img.shields.io/badge/Ko--fi-Support-C2A061?style=for-the-badge&labelColor=1C1A17&logo=kofi&logoColor=EDE8DF" alt="Ko-fi: Support"></a>
@@ -74,6 +74,14 @@ SmartAstro leads you from the stack to the finished picture in six phases. Every
   <tr>
     <td width="50%" valign="top"><b>⧉ Snapshots and A/B compare</b><br>Every step is kept: compare, go back, undo, linked compare windows.</td>
     <td width="50%" valign="top"><b>✎ Ready to share</b><br>JPG, PNG, TIFF, FITS, object names, signature, info box, before/after and workflow picture.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>▷ Processing Clip</b><br>The way from the stack to the finished picture as a short clip with smooth transitions, as MP4 or GIF, ready to share.</td>
+    <td width="50%" valign="top"><b>✶ Finer stars</b><br>The stars come back gently sharpened and with weaker halos. A built-in check prevents rings and dark holes.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>❋ Hα for galaxies</b><br>Two stacks of the same galaxy, for example Seestar IRCUT and LP? <b>Add Hα colour</b> brings the red star-forming regions into the natural picture, as gently as you like.</td>
+    <td width="50%" valign="top"><b>⇩ Opens your files</b><br>FITS, PixInsight files (XISF), TIFF, PNG and JPG, one or several at once, also by drag and drop.</td>
   </tr>
 </table>
 
@@ -150,7 +158,7 @@ The **Quick Guide** shows the first start, the Auto workflow and the step-by-ste
 ### System requirements
 
 - Windows 10 or 11, 64 bit, 16 GB memory recommended, screen 1600 × 900 or more
-- Stacked pictures (FITS, TIFF, PNG, JPG) from a smart telescope or any other camera: RGB, dual-band, dual duo-band or single filter files
+- Stacked pictures (FITS, XISF, TIFF, PNG, JPG) from a smart telescope or any other camera: RGB, dual-band, dual duo-band or single filter files
 - Internet only for finding the position and the colour calibration; with the optional offline star catalogue, finding the position works without it
 
 ### Optional additional programs
@@ -169,7 +177,8 @@ These programs are not part of SmartAstro and come with their own licences.
 
 ## Feedback and support
 
-- Found a bug or have an idea? **[Send me an email](mailto:starlog.developer@gmail.com?subject=SmartAstro%20feedback)**: **starlog.developer@gmail.com**. Please attach the log file (**Settings › Open log file**).
+- Found a bug or have an idea? **[Send me an email](mailto:starlog.developer@gmail.com?subject=SmartAstro%20feedback)**: **starlog.developer@gmail.com**.
+- For a bug, please click **Settings › Report a problem** and attach the text file it creates. It contains the log and details about your PC, but no pictures.
 
 SmartAstro holds countless evenings and weekends. If it helps you with your pictures, I am glad about your support (just click the little cup):
 

@@ -2,10 +2,11 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-C2A061?style=for-the-badge&labelColor=1C1A17&logo=windows&logoColor=EDE8DF" alt="Windows: 10 | 11">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Version-1.12.26b-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Version: 1.12.26b"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Version-1.12.26n-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Version: 1.12.26n"></a>
   <a href="LICENSE.txt"><img src="https://img.shields.io/badge/License-Freeware-C2A061?style=for-the-badge&labelColor=1C1A17" alt="License: Freeware"></a>
   <img src="https://img.shields.io/badge/UI-5%20Sprachen-C2A061?style=for-the-badge&labelColor=1C1A17" alt="UI: 5 Sprachen">
   <a href="https://ko-fi.com/skorpid"><img src="https://img.shields.io/badge/Ko--fi-Unterst%C3%BCtzen-C2A061?style=for-the-badge&labelColor=1C1A17&logo=kofi&logoColor=EDE8DF" alt="Ko-fi: Unterstützen"></a>
+  <a href="https://www.youtube.com/channel/UCGOrtlfMUdV2VVwo3ImWC7w"><img src="https://img.shields.io/badge/YouTube-Tutorials-C2A061?style=for-the-badge&labelColor=1C1A17&logo=youtube&logoColor=EDE8DF" alt="YouTube"></a>
 </p>
 
 <h3 align="center">Mach aus den gestackten Bildern deines Smart-Teleskops fertige Astrofotos.</h3>
@@ -21,6 +22,12 @@
 </p>
 
 <p align="center">🌐 <a href="README.md">English</a> · <b>Deutsch</b> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.zh-CN.md">中文</a></p>
+
+<table align="center">
+  <tr>
+    <td align="center"><br><b>▶ Neu bei SmartAstro? Schau dir die Tutorials auf YouTube an.</b><br>Sie zeigen jeden Klick, vom ersten Start bis zum fertigen Bild. Weitere Tutorials folgen.<br><br><a href="https://www.youtube.com/channel/UCGOrtlfMUdV2VVwo3ImWC7w"><img src="https://img.shields.io/badge/YouTube-SmartAstro%20Kanal-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="SmartAstro-Kanal auf YouTube" height="36"></a><br><br></td>
+  </tr>
+</table>
 
 ---
 
@@ -68,6 +75,14 @@ SmartAstro führt dich in sechs Phasen vom Stack zum fertigen Bild. Jeder Schrit
     <td width="50%" valign="top"><b>⧉ Snapshots und A/B-Wippe</b><br>Jeder Schritt bleibt erhalten: vergleichen, zurückgehen, rückgängig machen, verknüpfte Vergleichsfenster.</td>
     <td width="50%" valign="top"><b>✎ Fertig zum Teilen</b><br>JPG, PNG, TIFF, FITS, Objektnamen, Signatur, Infokasten, Vorher/Nachher- und Workflow-Bild.</td>
   </tr>
+  <tr>
+    <td width="50%" valign="top"><b>▷ Processing Clip</b><br>Der Weg vom Stack zum fertigen Bild als kurzer Clip mit weichen Übergängen, als MP4 oder GIF zum Teilen.</td>
+    <td width="50%" valign="top"><b>✶ Feinere Sterne</b><br>Die Sterne kommen dezent geschärft und mit schwächeren Halos zurück. Eine Prüfung schützt vor Ringen und dunklen Löchern.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>❋ Hα für Galaxien</b><br>Zwei Stacks derselben Galaxie, zum Beispiel Seestar IRCUT und LP? <b>Hα einfärben</b> holt die roten Sternentstehungsgebiete ins natürliche Bild, so dezent, wie du möchtest.</td>
+    <td width="50%" valign="top"><b>⇩ Öffnet deine Dateien</b><br>FITS, PixInsight-Dateien (XISF), TIFF, PNG und JPG, einzeln oder mehrere zugleich, auch per Drag &amp; Drop.</td>
+  </tr>
 </table>
 
 ## Ein Blick ins Programm
@@ -81,13 +96,34 @@ SmartAstro führt dich in sechs Phasen vom Stack zum fertigen Bild. Jeder Schrit
   </tr>
 </table>
 
+## Blend In
+
+**Blend In** in der Menüleiste mischt zwei Versionen deines Bildes mit einem weichen Übergang zu einem Bild. So kannst du zum Beispiel einen kräftig bearbeiteten Nebelkern in einen ruhigen Himmel einblenden oder die natürlichen Farben in den Hubble-Look übergehen lassen.
+
+<table>
+  <tr>
+    <td width="58%" align="center"><img src="images/screens/blend_in.jpg" alt="Das Fenster von Blend In: links Bilder, Richtung, Übergang, Ansicht und Ausgabe, rechts die Live-Vorschau." width="100%"><br><sub>Das Fenster von Blend In (hier auf Englisch): Zieh die Linie direkt im Bild, um den Übergang zu verschieben.</sub></td>
+    <td width="42%" align="center"><img src="images/screens/blend_in_result.jpg" alt="Das fertige Mischbild des Rosettennebels mit Infokasten und Signatur." width="100%"><br><sub>Das fertige Mischbild: Rosettennebel, links ohne Sterne, rechts im Hubble-Look mit Sternen.</sub></td>
+  </tr>
+</table>
+
+1. **Bilder:** Wähle zwei beliebige Snapshots als A und B und tausche sie mit einem Klick.
+2. **Richtung:** Der Übergang läuft in eine von acht Richtungen oder kreisförmig um einen Punkt, den du bestimmst.
+3. **Übergang:** Stelle **Position**, **Weicher Rand**, **Stärke** und **Gewicht** mit den Reglern ein. Die Linie und den weichen Rand kannst du auch direkt im Bild ziehen.
+4. **Ansicht:** Wechsle zwischen **Mischung**, **Nur A**, **Nur B** und **Maske**.
+5. **Ausgabe:** Speichere als JPG, PNG oder TIFF, auf Wunsch mit Signatur und Infokasten.
+
+Deine Snapshots bleiben unverändert, das Mischbild wird als neue Datei gespeichert.
+
 ## Video-Tutorials
 
-Das Tutorial auf Deutsch ansehen:
+**Alle Tutorials findest du auf dem [YouTube-Kanal von SmartAstro](https://www.youtube.com/channel/UCGOrtlfMUdV2VVwo3ImWC7w).** Am besten beginnst du mit der Kurzanleitung unten. Die Reihe geht mit einzelnen Themen weiter, etwa Workflow bearbeiten, Auto-Workflow und Blend In, und weitere Tutorials folgen. **[Abonniere den Kanal](https://www.youtube.com/channel/UCGOrtlfMUdV2VVwo3ImWC7w?sub_confirmation=1)**, damit du kein neues verpasst.
+
+Die Kurzanleitung auf Deutsch ansehen:
 
 <p align="center"><a href="https://youtu.be/XkSazzmgAPA"><img src="https://img.youtube.com/vi/XkSazzmgAPA/hqdefault.jpg" alt="SmartAstro tutorial (Deutsch)" width="560"></a></p>
 
-Das Tutorial in allen Sprachen:
+Die Kurzanleitung in allen Sprachen:
 
 <table>
   <tr>
@@ -122,7 +158,7 @@ Die **Kurzanleitung** zeigt auf wenigen Seiten den ersten Start, den Auto-Workfl
 ### Systemvoraussetzungen
 
 - Windows 10 oder 11, 64 Bit, 16 GB Arbeitsspeicher empfohlen, Bildschirm ab 1600 × 900
-- Gestackte Bilder (FITS, TIFF, PNG, JPG) eines Smart-Teleskops oder jeder anderen Kamera: RGB, Dualband, doppeltes Dualband oder Einzelfilter-Dateien
+- Gestackte Bilder (FITS, XISF, TIFF, PNG, JPG) eines Smart-Teleskops oder jeder anderen Kamera: RGB, Dualband, doppeltes Dualband oder Einzelfilter-Dateien
 - Internet nur für die Positionsbestimmung und die Farbkalibrierung; mit dem optionalen Offline-Sternkatalog klappt die Positionsbestimmung auch ohne
 
 ### Optionale Zusatzprogramme
@@ -135,13 +171,14 @@ SmartAstro arbeitet eigenständig. Ist eines dieser Programme installiert, wird 
 | [RC Astro (BlurXTerminator, NoiseXTerminator, StarXTerminator)](https://www.rc-astro.com) | Schärfen, Entrauschen, Sterne entfernen | kostenpflichtig |
 | [Cosmic Clarity](https://www.setiastro.com/cosmic-clarity) | Schärfen, Entrauschen | kostenlos |
 | [StarNet](https://www.starnetastro.com) | Sterne entfernen | kostenlos |
+| [SyQon Studio](https://syqon.eu) | Schärfen, Entrauschen, Sterne entfernen | einfache Modelle kostenlos, weitere kostenpflichtig |
 
 Diese Programme gehören nicht zu SmartAstro und haben ihre eigenen Lizenzen.
 
 ## Feedback und Unterstützung
 
-- Einen Fehler gefunden oder eine Idee? Öffne ein **[Issue](../../issues/new/choose)**. Bitte hänge die Log-Datei an (**Einstellungen › Log-Datei öffnen**).
-- Kontakt: **starlog.developer@gmail.com**
+- Einen Fehler gefunden oder eine Idee? **[Schreib mir eine E-Mail](mailto:starlog.developer@gmail.com?subject=SmartAstro%20Feedback)**: **starlog.developer@gmail.com**.
+- Bei einem Fehler klicke bitte auf **Einstellungen › Fehler melden** und hänge die erzeugte Textdatei an. Sie enthält das Log und Angaben zu deinem PC, aber keine Bilder.
 
 In SmartAstro stecken unzählige Abende und Wochenenden. Wenn es dir bei deinen Bildern hilft, freue ich mich über deine Unterstützung:
 

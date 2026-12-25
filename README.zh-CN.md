@@ -2,10 +2,11 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-C2A061?style=for-the-badge&labelColor=1C1A17&logo=windows&logoColor=EDE8DF" alt="Windows: 10 | 11">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Version-1.12.26b-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Version: 1.12.26b"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Version-1.12.26n-C2A061?style=for-the-badge&labelColor=1C1A17" alt="Version: 1.12.26n"></a>
   <a href="LICENSE.txt"><img src="https://img.shields.io/badge/License-%E5%85%8D%E8%B4%B9%E8%BD%AF%E4%BB%B6-C2A061?style=for-the-badge&labelColor=1C1A17" alt="License: 免费软件"></a>
   <img src="https://img.shields.io/badge/UI-5%20%E7%A7%8D%E8%AF%AD%E8%A8%80-C2A061?style=for-the-badge&labelColor=1C1A17" alt="UI: 5 种语言">
   <a href="https://ko-fi.com/skorpid"><img src="https://img.shields.io/badge/Ko--fi-%E6%94%AF%E6%8C%81-C2A061?style=for-the-badge&labelColor=1C1A17&logo=kofi&logoColor=EDE8DF" alt="Ko-fi: 支持"></a>
+  <a href="https://www.youtube.com/channel/UCGOrtlfMUdV2VVwo3ImWC7w"><img src="https://img.shields.io/badge/YouTube-%E8%A7%86%E9%A2%91%E6%95%99%E7%A8%8B-C2A061?style=for-the-badge&labelColor=1C1A17&logo=youtube&logoColor=EDE8DF" alt="YouTube"></a>
 </p>
 
 <h3 align="center">把智能望远镜叠加好的图片变成完成的天文照片。</h3>
@@ -21,6 +22,12 @@
 </p>
 
 <p align="center">🌐 <a href="README.md">English</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>中文</b></p>
+
+<table align="center">
+  <tr>
+    <td align="center"><br><b>▶ 刚开始使用 SmartAstro？请观看 YouTube 上的教程。</b><br>教程演示每一次点击，从首次启动到成片。更多教程即将推出。<br><br><a href="https://www.youtube.com/channel/UCGOrtlfMUdV2VVwo3ImWC7w"><img src="https://img.shields.io/badge/YouTube-SmartAstro%20%E9%A2%91%E9%81%93-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube 上的 SmartAstro 频道" height="36"></a><br><br></td>
+  </tr>
+</table>
 
 ---
 
@@ -68,6 +75,14 @@ SmartAstro 用六个阶段带你从叠加图走到成片。每一步都会测量
     <td width="50%" valign="top"><b>⧉ 快照与 A/B 对比</b><br>每一步都会保留：比较、返回、撤销、联动的对比窗口。</td>
     <td width="50%" valign="top"><b>✎ 随时分享</b><br>JPG、PNG、TIFF、FITS，天体名称、签名、信息框、前后对比图和流程图。</td>
   </tr>
+  <tr>
+    <td width="50%" valign="top"><b>▷ Processing Clip</b><br>用一段过渡平滑的短片展示从叠加图到成片的过程，可保存为 MP4 或 GIF 分享。</td>
+    <td width="50%" valign="top"><b>✶ 更精细的星点</b><br>放回的星点经过轻微锐化，光晕也会减弱。程序会自动检查，避免出现光环和暗洞。</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>❋ 星系 Hα</b><br>有同一星系的两张叠加图，例如 Seestar IRCUT 和 LP？<b>添加 Hα 颜色</b> 会把红色的恒星形成区加入自然色彩的图片，强度由你决定。</td>
+    <td width="50%" valign="top"><b>⇩ 打开你的文件</b><br>FITS、PixInsight 文件（XISF）、TIFF、PNG 和 JPG，可一次打开一个或多个，也支持拖放。</td>
+  </tr>
 </table>
 
 ## 程序一览
@@ -81,13 +96,34 @@ SmartAstro 用六个阶段带你从叠加图走到成片。每一步都会测量
   </tr>
 </table>
 
+## 融合
+
+菜单栏中的 **融合** 可以把同一张图片的两个版本以柔和的过渡合成一张。例如，可以把处理得较强的星云核心融入平静的天空，或让自然色彩逐渐过渡到哈勃风格。
+
+<table>
+  <tr>
+    <td width="58%" align="center"><img src="images/screens/blend_in.jpg" alt="融合窗口：左侧是图像、方向、过渡、视图和输出，右侧是实时预览。" width="100%"><br><sub>融合窗口（图中为英文界面）：直接在图像上拖动线条即可移动过渡位置。</sub></td>
+    <td width="42%" align="center"><img src="images/screens/blend_in_result.jpg" alt="玫瑰星云的融合成品，带信息框和签名。" width="100%"><br><sub>融合成品：玫瑰星云，左侧无星点，右侧为带星点的哈勃风格。</sub></td>
+  </tr>
+</table>
+
+1. **图像：** 任选两个快照作为 A 和 B，点击一下即可互换。
+2. **方向：** 过渡可以沿八个方向之一，也可以围绕你选定的点呈圆形展开。
+3. **过渡：** 用滑块调整 **位置**、**柔和边缘**、**强度** 和 **权重**。也可以直接在图像上拖动线条和柔和边缘。
+4. **视图：** 在 **混合**、**仅 A**、**仅 B** 和 **蒙版** 之间切换。
+5. **输出：** 保存为 JPG、PNG 或 TIFF，可选择添加签名和信息框。
+
+你的快照不会改变，融合结果会保存为新文件。
+
 ## 视频教程
 
-观看中文教程：
+**所有教程都在 [SmartAstro 的 YouTube 频道](https://www.youtube.com/channel/UCGOrtlfMUdV2VVwo3ImWC7w)。** 建议先看下面的快速指南。系列教程还会讲解单个主题，例如编辑工作流程、自动流程和融合，更多教程将陆续推出。**[订阅频道](https://www.youtube.com/channel/UCGOrtlfMUdV2VVwo3ImWC7w?sub_confirmation=1)**，不错过新教程。
+
+观看中文快速指南：
 
 <p align="center"><a href="https://youtu.be/zb8JPsiSv_g"><img src="https://img.youtube.com/vi/zb8JPsiSv_g/hqdefault.jpg" alt="SmartAstro tutorial (中文)" width="560"></a></p>
 
-所有语言的教程：
+所有语言的快速指南：
 
 <table>
   <tr>
@@ -122,7 +158,7 @@ SmartAstro 用六个阶段带你从叠加图走到成片。每一步都会测量
 ### 系统要求
 
 - Windows 10 或 11，64 位，建议 16 GB 内存，屏幕 1600 × 900 或更高
-- 来自智能望远镜或其他相机的叠加图片（FITS、TIFF、PNG、JPG）：RGB、双波段、双双波段或单滤镜文件
+- 来自智能望远镜或其他相机的叠加图片（FITS、XISF、TIFF、PNG、JPG）：RGB、双波段、双双波段或单滤镜文件
 - 只有确定位置和颜色校准需要联网；使用可选的离线星表时，确定位置无需联网
 
 ### 可选的附加程序
@@ -135,13 +171,14 @@ SmartAstro 可以独立工作。如果安装了以下程序之一，它会在相
 | [RC Astro (BlurXTerminator, NoiseXTerminator, StarXTerminator)](https://www.rc-astro.com) | 锐化、降噪、去除星点 | 付费 |
 | [Cosmic Clarity](https://www.setiastro.com/cosmic-clarity) | 锐化、降噪 | 免费 |
 | [StarNet](https://www.starnetastro.com) | 去除星点 | 免费 |
+| [SyQon Studio](https://syqon.eu) | 锐化、降噪、去除星点 | 基础模型免费，其他付费 |
 
 这些程序不属于 SmartAstro，适用其各自的许可。
 
 ## 反馈与支持
 
-- 发现错误或有想法？请提交 **[issue](../../issues/new/choose)**，并附上日志文件（**设置 › 打开日志文件**）。
-- 联系方式：**starlog.developer@gmail.com**
+- 发现错误或有想法？**[给我发邮件](mailto:starlog.developer@gmail.com?subject=SmartAstro%20Feedback)**：**starlog.developer@gmail.com**。
+- 如果是错误，请点击 **设置 › 报告问题**，并附上生成的文本文件。其中包含日志和电脑信息，不包含任何图片。
 
 SmartAstro 凝聚了无数个夜晚和周末。如果它对你的图片有帮助，欢迎支持：
 
