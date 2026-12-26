@@ -3,6 +3,29 @@
 All notable changes to SmartAstro. Downloads: [Releases](../../releases).
 Version numbers: `1.<month>.<year>` plus a letter for each further release of that month (for example 1.12.26b).
 
+## 1.12.26p · December 2026
+
+### New
+- **Expert mode in the Hubble Studio:** a switch at the top changes between **Simple** and **Expert**. SmartAstro always starts in Simple, which works as before. Expert is for editing by hand and has six steps: Lines, Dynamics, Palette, Colours, Brightness and Finish.
+- **Start values measured on your picture:** every slider in Expert starts at a value recommended for your picture. Change only what you like; **Auto** brings the recommended value back.
+- **12 palettes** in Expert: Soft, SHO, HSO, Dynamic and Natural, plus the new Natural Gold, HOO, OSH, OHS, OHH, HOS and HSS. **Show all palettes** puts all twelve side by side, computed from your own picture.
+- **More control over the colours:** strength of red, green and blue (linked if you like), a view of a single channel, automatic balance, hue, colour strength and brightness for each line, and protection against magenta. Soft and SHO also have the target colours rust, gold and blue and the colour band.
+- **SmartMask in every step:** it keeps colour noise out of the sky and can be switched on or off for each step of Expert.
+
+### Improved
+- **The three checks in the last step** of the Hubble Studio now really measure your picture, in Simple and in Expert: are the colours of the lines clearly different, does the sky stay calm, do bright cores keep their detail? A dot turns yellow when something is really off. Hover over it to see the measured value.
+
+### Good to know
+- The Auto workflow gives the same results as before. Expert settings are saved in your project, but not in workflow files.
+- **Very small objects** such as the Ring Nebula can turn grey in Simple with the SHO palette if S-II was recorded separately. Use Expert or the Soft palette for them.
+
+## 1.12.26o · December 2026
+
+### Improved
+- **Add Hα colour:** the Hα blending has been refined a little further, based on user feedback.
+- **Fine noise reduction:** made it faster, around 50 % (if your graphics card supports it).
+- **SmartMask:** the mask is now calculated partly in the background, so the Stretching menu loads faster.
+
 ## 1.12.26o · December 2026
 
 ### Improved
