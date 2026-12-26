@@ -1,145 +1,149 @@
-<p align="center"><img src="../img/logo.png" width="96" alt="SmartAstro logo"></p>
+<p align="center"><img src="../img/logo.png" width="96" alt="SmartAstro"></p>
 
 <h1 align="center">SmartAstro · Quick Guide</h1>
 
-<p align="center"><b>From a stacked smart-telescope picture to a finished astrophoto in a few clicks.</b><br>
-Example throughout this guide: <b>NGC 2237, the Rosette Nebula</b>, dual-band recording, finished with the Hubble look <b>“Soft”</b>.</p>
+🌐 [English](README.md) · [Deutsch](QUICK_GUIDE_de.md) · [Español](QUICK_GUIDE_es.md) · [Français](QUICK_GUIDE_fr.md) · [简体中文](QUICK_GUIDE_zh.md) · [PDF](../pdf/SmartAstro_Quick_Guide_EN.pdf)
 
-🌐 [English](README.md) · [Deutsch](QUICK_GUIDE_de.md) · [Español](QUICK_GUIDE_es.md) · [Français](QUICK_GUIDE_fr.md) · [简体中文](QUICK_GUIDE_zh.md)
+<p align="center"><b>From the stacked smart telescope picture to a finished astrophoto in a few clicks.</b><br><sub>SmartAstro 1.12.26p</sub></p>
 
 ---
 
 ## Contents
 
 - [1. Before you start](#1-before-you-start)
-- [2. First start](#2-first-start)
-  - [2.1 Choose your language](#21-choose-your-language)
-  - [2.2 External tools](#22-external-tools)
-- [3. Way 1: the fast way (Auto workflow)](#3-way-1-the-fast-way-auto-workflow)
-  - [3.1 Open your picture](#31-open-your-picture)
-  - [3.2 Start the Auto workflow](#32-start-the-auto-workflow)
-  - [3.3 Save and export](#33-save-and-export)
-- [4. Way 2: step by step](#4-way-2-step-by-step)
-  - [4.1 How a step works](#41-how-a-step-works)
-  - [4.2 The last step: save your result](#42-the-last-step-save-your-result)
+  - [1.1 Download and start](#11-download-and-start)
+  - [1.2 Additional programs](#12-additional-programs)
+  - [1.3 Your picture](#13-your-picture)
+- [2. The quick way: Auto workflow](#2-the-quick-way-auto-workflow)
+- [3. The detailed way: step by step](#3-the-detailed-way-step-by-step)
+  - [3.1 The six phases](#31-the-six-phases)
+  - [3.2 The Hubble look](#32-the-hubble-look)
+- [4. Saving and sharing](#4-saving-and-sharing)
 - [5. Good to know](#5-good-to-know)
 
 ---
 
 ## 1. Before you start
 
-Download the latest `SmartAstro.exe` from the **Releases** page of this repository and start it with a double-click. No installation is needed.
+### 1.1 Download and start
 
-> **Windows SmartScreen:** SmartAstro is a free program and is not signed with a paid certificate. On the first start Windows may show *“Windows protected your PC”*. Click **More info** and then **Run anyway**. You only have to do this once.
+Download the latest `SmartAstro.exe` from the **Releases** page on GitHub, put it into a folder of its own and start it with a double-click. There is nothing to install. At the first start you choose your language.
 
-What you need: a stacked picture from your smart telescope (FITS, TIFF, PNG or JPG). A FITS file straight from the telescope (still *linear*, that is very dark) gives the best results.
+> **Windows SmartScreen:** SmartAstro is free and not signed with a purchased certificate. That is why Windows may show “Windows protected your PC” at the first start. Click **More info** and then **Run anyway**.
 
-<!-- pagebreak -->
+### 1.2 Additional programs
 
-## 2. First start
+<img src="../img/manual/en/first_found.jpg" align="right" width="364" alt="Additional programs">
 
-On the very first start SmartAstro asks two short questions. After that it always opens straight into the main window.
+At the first start SmartAstro looks on your PC for the programs it works with. Two free ones are enough to begin with:
 
-### 2.1 Choose your language
+- **GraXpert** reduces noise, sharpens and removes gradients.
+- **StarNet** removes the stars so that you can work on the nebula on its own.
 
-<img src="../img/en/first_language.png" align="right" width="340" alt="2.1 Choose your language">
+Cosmic Clarity, SyQon and RC Astro (paid) are supported too, but not required. Under **Settings › External tools**, **Download** takes you to the maker's page. **Test** uses a small picture to check that everything works.
 
-Pick your language from the list and confirm. You can change it later at any time under **Settings › Language** (it takes effect after a restart).
+<br clear="right">
 
-### 2.2 External tools
+### 1.3 Your picture
 
-SmartAstro does most of the work on its own. A few steps can additionally use well-known free or paid programs. On the first start SmartAstro searches your computer for them and shows what it found:
+<img src="../img/manual/en/filter_dialog.jpg" align="right" width="364" alt="Your picture">
 
-<p align="center"><img src="../img/en/first_found.png" width="400" alt="2.2 External tools"> <img src="../img/en/tools_dialog.png" width="470" alt="2.2 External tools"></p>
+The best choice is the linear stack, just as your telescope saves it. It still looks very dark. SmartAstro reads FITS, XISF, TIFF, PNG and JPG. **Simply drag the file onto the window** or use **File › Open image(s)**. Open several files of the same object together.
 
-- ✓ green: found and ready to use.
-- ✗ red: not found. The link **Download** opens the maker’s page. All steps also work without these programs; you just have fewer tools to choose from.
-- RC Astro is a paid product and entirely optional.
+SmartAstro then asks for the filter of the recording. Usually the file already names it and you only confirm with **Yes, right**.
 
-Click **Continue to the settings** and the window **External tools** opens. Here you can check or change the paths. **Search** looks again, **…** lets you pick the program file by hand and **Test** processes a small test picture so you know that everything works. You can open this window again at any time under **Settings › External tools**.
+<br clear="right">
 
-<!-- pagebreak -->
+## 2. The quick way: Auto workflow
 
-## 3. Way 1: the fast way (Auto workflow)
+The Auto workflow processes one picture or a whole folder by itself. It measures every picture and chooses the right values.
 
-The Auto workflow runs all steps by itself, always with the values SmartAstro measures from your picture. It is the quickest way to a good result.
+1. Click **Auto workflow** in the menu bar at the top.
+2. Choose your pictures with **Choose files** or **Choose folder**. If a picture is already open, use **Current file**.
+3. Leave **Recommended settings** selected and check the filter in the column on the right.
+4. Would you like to change something later? Then tick **Keep all in-between steps**.
+5. Click **Run**. The line above tells you roughly how long it takes.
 
-### 3.1 Open your picture
+<p align="center"><img src="../img/manual/en/auto_dialog.jpg" width="728" alt="The quick way: Auto workflow"><br><sub>Three pictures from five files: SmartAstro recognises what belongs together.</sub></p>
 
-<img src="../img/quick/start_page.png" align="right" width="440" alt="3.1 Open your picture">
+The finished pictures are in the folder **SmartAstro Results** next to your recordings. For nebulae taken with a dual-band filter, the Hubble look is already included.
 
-Simply **drag your file onto the window**, or click the large field in the middle. You can also use **File › Open image(s)** (Ctrl+O).
+## 3. The detailed way: step by step
 
-Dual-band pictures are recognised from the file. The Hubble look is then switched on automatically; for a single dual-band file SmartAstro chooses the variant **Soft**.
+Here you decide for yourself. Every step opens with the values SmartAstro recommends for your picture, so you don't have to understand every slider.
 
-### 3.2 Start the Auto workflow
+<p align="center"><img src="../img/manual/en/window_full.jpg" width="100%" alt="The detailed way: step by step"><br><sub>1 Menus · 2 Phases · 3 Steps · 4 Options · 5 Picture · 6 Snapshots · 7 Save result</sub></p>
 
-The Auto workflow can be started from two places:
+1. At the top left you see the six **phases**, and below them the **steps** of the chosen phase.
+2. Click **Run**. The step is computed and you see the result in the picture.
+3. You don't like it? Move a slider and click **Run** again. **↺ Auto** brings the recommended value back.
+4. **Next step →** moves on, **Skip** leaves a step out.
 
-| Where | Button |
+Every computed step stays on the right as a **snapshot**. A double-click takes you back to it, **Ctrl+Z** undoes the last step. Your original picture is never changed.
+
+### 3.1 The six phases
+
+| Phase | What happens |
 |---|---|
-| Menu bar, always visible | <img src="../img/quick/btn_auto.png" height="30" alt="3.2 Start the Auto workflow"> |
-| Start page, before a picture is open | **Start Auto-Workflow** |
+| **Prepare** | Cut off the edges, find the position in the sky, remove hot pixels, the gradient and the colour cast of the background |
+| **Calibrate** | Natural colours based on the stars, remove the green cast, add Hα colour to galaxies if you like |
+| **Clarify** | Sharpen, reduce noise and take out the stars |
+| **Stretch** | The dark picture becomes bright, then curves refine the contrast |
+| **Colour** | Hubble look, colour shift and saturation |
+| **Refine** | Local contrast, remove veil, stars back and smooth the last grain |
 
-<img src="../img/quick/auto_dialog.png" align="right" width="440" alt="3.2 Start the Auto workflow">
+<p align="center"><img src="../img/manual/common/step_stretch_1.jpg" width="48%" alt="The six phases"> <img src="../img/manual/common/step_stretch_2.jpg" width="48%" alt="The six phases"><br><sub>The most important moment: stretching reveals what is in the picture.</sub></p>
 
-The Auto workflow window opens:
+### 3.2 The Hubble look
 
-1. **Choose files …** or **Choose folder …**: one picture or a whole folder of FITS files. Files of the same object taken with different filters are combined into one picture.
-2. Choose the settings: **Recommended settings** (best for a start), **Last settings** or **Open settings** to switch single steps on or off and to choose tools.
-3. For the Rosette Nebula check that the step **Hubble look** uses **Soft**.
-4. Optional: **Keep all in-between steps**. Then every step is saved as a snapshot and the picture opens in the main window afterwards, so you can still change single steps.
-5. Click **Run**. SmartAstro shows the progress and an estimate of the time and the disk space needed.
+<img src="../img/manual/en/opt_hubble.jpg" align="right" width="260" alt="The Hubble look">
 
-### 3.3 Save and export
+For nebulae taken with a dual-band or narrowband filter there is the step **Hubble Studio**. It colours hydrogen and sulphur golden and oxygen blue.
 
-When the Auto workflow is finished, the results are in the folder **SmartAstro Ergebnisse** next to your picture: the finished picture as **JPG, PNG, TIFF or FITS**, if you like a **Before/after** picture (the original stack next to the result) and a **Workflow picture** that shows every step as a small tile.
+- The easiest way: choose **Soft** and click **Run**.
+- With more control: **Open Hubble Studio** leads you through palette, colours and structure in five steps.
+- For experienced users: **Expert** mode in the studio offers twelve palettes and all settings.
 
-<p align="center"><img src="../img/quick/rosette_window.jpg" width="520" alt="The finished Rosette Nebula in the main window"> <img src="../img/quick/export_dialog.png" width="330" alt="Export window"></p>
+For normal colour pictures this step is skipped.
 
-If you kept the in-between steps, the picture is open in the main window. Click **Save result** at the top right (Ctrl+E):
+<br clear="right">
 
-<p align="center"><img src="../img/quick/btn_save.png" height="34" alt="3.3 Save and export"></p>
+<p align="center"><img src="../img/manual/common/step_hubble_1.jpg" width="48%" alt="The Hubble look"> <img src="../img/manual/common/step_hubble_2.jpg" width="48%" alt="The Hubble look"><br><sub>Before and after with the palette Soft</sub></p>
 
-- **Format**: JPG or PNG to share, TIFF for printing, FITS to keep working in other programs (with sky coordinates, without labels).
-- **Size**: full resolution or common sizes such as 4K, web and forums, Full HD or Instagram.
-- **In the picture**: object names, grid, scale, your signature and an info box can be drawn into JPG and PNG files. Set them up under the menu **Output**.
+## 4. Saving and sharing
 
-<!-- pagebreak -->
+<img src="../img/manual/en/export_dialog.jpg" align="right" width="458" alt="Saving and sharing">
 
-## 4. Way 2: step by step
+Click **Save result** at the top right or press **Ctrl+E**.
 
-If you want to see and decide every step yourself, work through the phases on the left. You do not have to understand every slider: every step opens with the values SmartAstro recommends for your picture.
+- **JPG** for sharing, **PNG** or **TIFF** for printing and picture editing, **FITS** for other astronomy programs.
+- **Size**: full resolution or smaller, for example for forums or Instagram.
+- **In the picture**: object names, signature, info box and more.
 
-### 4.1 How a step works
+<br clear="right">
 
-<img src="../img/quick/rosette_stretch.jpg" align="right" width="460" alt="4.1 How a step works">
+<img src="../img/manual/en/beforeafter_dialog.jpg" align="right" width="458" alt="Saving and sharing">
 
-1. **Phases** (top left): Prepare, Calibrate, Clarify, Stretch, Colour, Refine. The little constellations fill up with stars as you finish steps.
-2. **Steps** of the chosen phase below them.
-3. **Options** of the step: choose a tool and, if you like, move the sliders. Live tools show every change in the picture at once.
-4. Click **Run**. The step is computed and you stay in the step, so you can compare and adjust. The **Next step** button is now highlighted.
-5. If you move a slider again, **Run** is highlighted again. When you are happy, click **Next step**.
+The menu **Output** has even more:
 
-Every result is kept as a **snapshot** in the column on the right. A click on a snapshot shows that state again; **Ctrl+Z** undoes the last step.
+- **Before/after**: stack and result side by side.
+- **Workflow picture**: all steps as tiles in one picture.
+- **Processing Clip**: the way to the finished picture as a short video.
 
-### 4.2 The last step: save your result
-
-<img src="../img/quick/rosette_done.jpg" align="right" width="380" alt="4.2 The last step: save your result">
-
-After the last step (**Stars back**) SmartAstro tells you that your picture is finished:
-
-- **Save result …** opens the export window shown in 3.3.
-- **Make even more of it**: object labels, signature, info box, workflow picture and before/after picture.
-- **Back to the last step** if you want to change something.
-
-Tip: **File › Save project** (Ctrl+S) keeps all snapshots, so you can continue later exactly where you stopped.
+<br clear="right">
 
 ## 5. Good to know
 
-- **Tooltips**: rest the mouse on any button or slider for a short explanation. They can be switched off under **View**.
-- **A/B compare** (Ctrl+B) shows a before/after wipe in the picture; **To compare window** (Ctrl+K) opens a state in its own window.
-- **Workflows**: your own order of steps, tools and values can be saved under **Workflow › Save workflow**.
-- The complete manual explains every menu, every step and every slider: see the [manual](../manual/MANUAL_en.md).
+- Go on later: **File › Save project** (Ctrl+S) saves all snapshots.
+- Compare: **A/B compare** (Ctrl+B) splits the picture into before and after.
+- Explanations: let the mouse rest on a button or slider.
+- Your own workflow: **Workflow › Save workflow** remembers steps, tools and values.
+- Something doesn't work? **Settings › Report a problem** creates a file that you can send to the address shown.
+- Read more: the **question mark** at the top right opens the full manual and the video tutorials.
 
-<p align="center"><sub>SmartAstro is free software. Mentioned third-party programs (GraXpert, Cosmic Clarity, RC Astro, StarNet) belong to their makers.</sub></p>
+<p align="center"><img src="../img/manual/common/closing.jpg" width="100%" alt="IC 410"><br><sub>IC 410, processed with SmartAstro</sub></p>
+
+---
+
+📖 **[Every step and every slider in detail: the full manual](../manual/MANUAL_en.md)**
+

@@ -6,7 +6,7 @@
 
 ## Quick Guide
 
-First start, the fast way with the Auto workflow and the step-by-step way, shown on the Rosette Nebula (NGC 2237). About 6 pages.
+First start, the quick way with the Auto workflow, the step-by-step way, the Hubble look and saving, shown on the North America Nebula (NGC 7000). 5 pages.
 
 | Language | Web page | PDF |
 |---|---|---|
@@ -18,7 +18,7 @@ First start, the fast way with the Auto workflow and the step-by-step way, shown
 
 ## User Manual
 
-Every menu, every phase, every step and every slider, with examples of the Waterbug Galaxy (NGC 5033) and NGC 7000. About 23 pages.
+Every menu, all steps with before and after pictures, the Hubble Studio with its Expert mode, the Auto workflow and all outputs, with examples of NGC 7000, IC 410, M 51 and M 33. About 33 pages.
 
 | Language | Web page | PDF |
 |---|---|---|

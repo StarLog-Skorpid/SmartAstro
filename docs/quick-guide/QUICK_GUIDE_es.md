@@ -1,145 +1,149 @@
-<p align="center"><img src="../img/logo.png" width="96" alt="SmartAstro logo"></p>
+<p align="center"><img src="../img/logo.png" width="96" alt="SmartAstro"></p>
 
 <h1 align="center">SmartAstro · Guía rápida</h1>
 
-<p align="center"><b>De una imagen apilada de tu telescopio inteligente a una astrofoto terminada en pocos clics.</b><br>
-Ejemplo en toda esta guía: <b>NGC 2237, la nebulosa Roseta</b>, toma de banda dual, terminada con el aspecto Hubble <b>«Soft»</b>.</p>
+🌐 [English](README.md) · [Deutsch](QUICK_GUIDE_de.md) · [Español](QUICK_GUIDE_es.md) · [Français](QUICK_GUIDE_fr.md) · [简体中文](QUICK_GUIDE_zh.md) · [PDF](../pdf/SmartAstro_Quick_Guide_ES.pdf)
 
-🌐 [English](README.md) · [Deutsch](QUICK_GUIDE_de.md) · [Español](QUICK_GUIDE_es.md) · [Français](QUICK_GUIDE_fr.md) · [简体中文](QUICK_GUIDE_zh.md)
+<p align="center"><b>De la imagen apilada de tu telescopio inteligente a la astrofoto terminada en pocos clics.</b><br><sub>SmartAstro 1.12.26p</sub></p>
 
 ---
 
 ## Contenido
 
 - [1. Antes de empezar](#1-antes-de-empezar)
-- [2. Primer inicio](#2-primer-inicio)
-  - [2.1 Elige tu idioma](#21-elige-tu-idioma)
-  - [2.2 Programas externos](#22-programas-externos)
-- [3. Camino 1: el camino rápido (flujo automático)](#3-camino-1-el-camino-rápido-flujo-automático)
-  - [3.1 Abre tu imagen](#31-abre-tu-imagen)
-  - [3.2 Inicia el flujo automático](#32-inicia-el-flujo-automático)
-  - [3.3 Guardar y exportar](#33-guardar-y-exportar)
-- [4. Camino 2: paso a paso](#4-camino-2-paso-a-paso)
-  - [4.1 Cómo funciona un paso](#41-cómo-funciona-un-paso)
-  - [4.2 El último paso: guarda tu resultado](#42-el-último-paso-guarda-tu-resultado)
+  - [1.1 Descargar e iniciar](#11-descargar-e-iniciar)
+  - [1.2 Programas adicionales](#12-programas-adicionales)
+  - [1.3 Tu imagen](#13-tu-imagen)
+- [2. El camino rápido: flujo automático](#2-el-camino-rápido-flujo-automático)
+- [3. El camino detallado: paso a paso](#3-el-camino-detallado-paso-a-paso)
+  - [3.1 Las seis fases](#31-las-seis-fases)
+  - [3.2 El aspecto Hubble](#32-el-aspecto-hubble)
+- [4. Guardar y compartir](#4-guardar-y-compartir)
 - [5. Conviene saber](#5-conviene-saber)
 
 ---
 
 ## 1. Antes de empezar
 
-Descarga el `SmartAstro.exe` más reciente de la página **Releases** de este repositorio e inícialo con un doble clic. No hace falta instalar nada.
+### 1.1 Descargar e iniciar
 
-> **Windows SmartScreen:** SmartAstro es un programa gratuito y no está firmado con un certificado de pago. En el primer inicio Windows puede mostrar *«Windows protegió su PC»*. Haz clic en **Más información** y después en **Ejecutar de todas formas**. Solo hay que hacerlo una vez.
+Descarga la última versión de `SmartAstro.exe` en la página **Releases** de GitHub, ponla en una carpeta propia y ábrela con doble clic. No hay que instalar nada. En el primer inicio eliges tu idioma.
 
-Lo que necesitas: una imagen apilada de tu telescopio inteligente (FITS, TIFF, PNG o JPG). Un archivo FITS directamente del telescopio (todavía *lineal*, es decir, muy oscuro) da los mejores resultados.
+> **Windows SmartScreen:** SmartAstro es gratuito y no está firmado con un certificado de pago. Por eso Windows puede mostrar «Windows protegió su PC» en el primer inicio. Haz clic en **Más información** y después en **Ejecutar de todas formas**.
 
-<!-- pagebreak -->
+### 1.2 Programas adicionales
 
-## 2. Primer inicio
+<img src="../img/manual/es/first_found.jpg" align="right" width="364" alt="Programas adicionales">
 
-En el primer inicio SmartAstro hace dos preguntas breves. Después siempre abre directamente la ventana principal.
+En el primer inicio, SmartAstro busca en tu PC los programas con los que trabaja. Para empezar bastan dos gratuitos:
 
-### 2.1 Elige tu idioma
+- **GraXpert** reduce el ruido, enfoca y quita gradientes.
+- **StarNet** quita las estrellas para que puedas trabajar la nebulosa por separado.
 
-<img src="../img/es/first_language.png" align="right" width="340" alt="2.1 Elige tu idioma">
+También son compatibles Cosmic Clarity, SyQon y RC Astro (de pago), pero no son necesarios. En **Ajustes › Programas externos**, **Descargar** te lleva a la página del fabricante. **Probar** comprueba con una imagen pequeña que todo funciona.
 
-Elige tu idioma en la lista y confirma. Puedes cambiarlo en cualquier momento en **Ajustes › Idioma** (se aplica tras reiniciar).
+<br clear="right">
 
-### 2.2 Programas externos
+### 1.3 Tu imagen
 
-SmartAstro hace la mayor parte del trabajo por sí mismo. Algunos pasos pueden usar además programas conocidos, gratuitos o de pago. En el primer inicio SmartAstro los busca en tu ordenador y muestra lo que ha encontrado:
+<img src="../img/manual/es/filter_dialog.jpg" align="right" width="364" alt="Tu imagen">
 
-<p align="center"><img src="../img/es/first_found.png" width="400" alt="2.2 Programas externos"> <img src="../img/es/tools_dialog.png" width="470" alt="2.2 Programas externos"></p>
+Lo ideal es la imagen apilada lineal, tal como la guarda tu telescopio. Todavía se ve muy oscura. SmartAstro lee FITS, XISF, TIFF, PNG y JPG. **Arrastra el archivo a la ventana** o usa **Archivo › Abrir imagen(es)**. Abre juntos los archivos de un mismo objeto.
 
-- ✓ verde: encontrado y listo para usar.
-- ✗ rojo: no encontrado. El enlace **Descargar** abre la página del fabricante. Todos los pasos funcionan también sin estos programas; solo tienes menos herramientas para elegir.
-- RC Astro es un producto de pago y totalmente opcional.
+Después, SmartAstro pregunta por el filtro de la toma. Casi siempre está anotado en el archivo y solo tienes que confirmar con **Sí, correcto**.
 
-Haz clic en **Continuar a los ajustes** y se abre la ventana **Programas externos**. Aquí puedes comprobar o cambiar las rutas. **Buscar** vuelve a buscar, **…** te deja elegir el archivo del programa a mano y **Probar** procesa una pequeña imagen de prueba para que sepas que todo funciona. Puedes volver a abrir esta ventana en cualquier momento en **Ajustes › Programas externos**.
+<br clear="right">
 
-<!-- pagebreak -->
+## 2. El camino rápido: flujo automático
 
-## 3. Camino 1: el camino rápido (flujo automático)
+El flujo automático procesa por sí solo una imagen o una carpeta entera. Mide cada imagen y elige los valores adecuados.
 
-El flujo automático ejecuta todos los pasos por sí solo, siempre con los valores que SmartAstro mide en tu imagen. Es el camino más rápido hacia un buen resultado.
+1. Pulsa **Flujo automático** arriba, en la barra de menús.
+2. Elige tus imágenes con **Elegir archivos** o **Elegir carpeta**. Si ya hay una imagen abierta, usa **Imagen actual**.
+3. Deja seleccionado **Ajustes recomendados** y revisa el filtro en la columna de la derecha.
+4. ¿Quieres cambiar algo más tarde? Entonces marca **Conservar todos los pasos intermedios**.
+5. Pulsa **Iniciar**. Encima se indica cuánto tardará aproximadamente.
 
-### 3.1 Abre tu imagen
+<p align="center"><img src="../img/manual/es/auto_dialog.jpg" width="728" alt="El camino rápido: flujo automático"><br><sub>Tres imágenes a partir de cinco archivos: SmartAstro reconoce qué archivos van juntos.</sub></p>
 
-<img src="../img/quick/es/start_page.png" align="right" width="440" alt="3.1 Abre tu imagen">
+Las imágenes terminadas están en la carpeta **Resultados de SmartAstro**, junto a tus tomas. En las nebulosas tomadas con filtro de doble banda, el aspecto Hubble ya está incluido.
 
-Simplemente **arrastra tu archivo a la ventana** o haz clic en el gran campo del centro. También puedes usar **Archivo › Abrir imagen(es)** (Ctrl+O).
+## 3. El camino detallado: paso a paso
 
-Las imágenes de banda dual se reconocen por el archivo. El aspecto Hubble se activa entonces automáticamente; para un único archivo de banda dual SmartAstro elige la variante **Soft**.
+Aquí decides tú. Cada paso se abre con los valores que SmartAstro recomienda para tu imagen, así que no hace falta entender todos los controles.
 
-### 3.2 Inicia el flujo automático
+<p align="center"><img src="../img/manual/es/window_full.jpg" width="100%" alt="El camino detallado: paso a paso"><br><sub>1 Menús · 2 Fases · 3 Pasos · 4 Opciones · 5 Imagen · 6 Instantáneas · 7 Guardar el resultado</sub></p>
 
-El flujo automático se puede iniciar desde dos lugares:
+1. Arriba a la izquierda ves las seis **fases** y, debajo, los **pasos** de la fase elegida.
+2. Pulsa **Aplicar**. El paso se calcula y ves el resultado en la imagen.
+3. ¿No te gusta? Mueve un control y pulsa otra vez **Aplicar**. **↺ Auto** recupera el valor recomendado.
+4. Con **Paso siguiente →** sigues adelante, con **Omitir** dejas fuera un paso.
 
-| Dónde | Botón |
+Cada paso calculado queda a la derecha como **instantánea**. Con un doble clic vuelves a ella y **Ctrl+Z** deshace el último paso. Tu imagen original no se modifica nunca.
+
+### 3.1 Las seis fases
+
+| Fase | Qué ocurre |
 |---|---|
-| Barra de menús, siempre visible | <img src="../img/quick/es/btn_auto.png" height="30" alt="3.2 Inicia el flujo automático"> |
-| Página de inicio, antes de abrir una imagen | **Iniciar flujo automático** |
+| **Preparar** | Recortar los bordes, encontrar la posición en el cielo, quitar píxeles calientes, el gradiente y el tinte del fondo |
+| **Calibrar** | Colores naturales a partir de las estrellas, quitar la dominante verde y, en galaxias, añadir Hα si quieres |
+| **Aclarar** | Enfocar, reducir el ruido y separar las estrellas |
+| **Estirar** | La imagen oscura se aclara, después las curvas afinan el contraste |
+| **Color** | Aspecto Hubble, desplazar colores y saturación |
+| **Pulir** | Contraste local, quitar el velo, devolver las estrellas y suavizar el último grano |
 
-<img src="../img/quick/es/auto_dialog.png" align="right" width="440" alt="3.2 Inicia el flujo automático">
+<p align="center"><img src="../img/manual/common/step_stretch_1.jpg" width="48%" alt="Las seis fases"> <img src="../img/manual/common/step_stretch_2.jpg" width="48%" alt="Las seis fases"><br><sub>El momento más importante: al estirar se ve lo que contiene la imagen.</sub></p>
 
-Se abre la ventana del flujo automático:
+### 3.2 El aspecto Hubble
 
-1. **Elegir archivos …** o **Elegir carpeta …**: una imagen o una carpeta entera de archivos FITS. Los archivos del mismo objeto tomados con distintos filtros se combinan en una sola imagen.
-2. Elige los ajustes: **Ajustes recomendados** (lo mejor para empezar), **Últimos ajustes** o **Abrir ajustes** para activar o desactivar pasos concretos y elegir herramientas.
-3. Para la nebulosa Roseta comprueba que el paso **Aspecto Hubble** usa **Soft**.
-4. Opcional: **Conservar todos los pasos intermedios**. Así cada paso se guarda como instantánea y la imagen se abre después en la ventana principal, de modo que aún puedes cambiar pasos concretos.
-5. Haz clic en **Aplicar**. SmartAstro muestra el progreso y una estimación del tiempo y del espacio en disco necesarios.
+<img src="../img/manual/es/opt_hubble.jpg" align="right" width="260" alt="El aspecto Hubble">
 
-### 3.3 Guardar y exportar
+Para nebulosas tomadas con filtro de doble banda o de banda estrecha existe el paso **Hubble Studio**. Colorea el hidrógeno y el azufre en dorado y el oxígeno en azul.
 
-Cuando el flujo automático termina, los resultados están en la carpeta **SmartAstro Ergebnisse** junto a tu imagen: la imagen terminada en **JPG, PNG, TIFF o FITS**, si quieres una imagen **antes/después** (el apilado original junto al resultado) y una **imagen del flujo de trabajo** que muestra cada paso como una pequeña miniatura.
+- Lo más fácil: elige **Soft** y pulsa **Aplicar**.
+- Con más control: **Abrir Hubble Studio** te guía en cinco pasos por la paleta, los colores y la estructura.
+- Para usuarios con experiencia: el modo **Experto** ofrece doce paletas y todos los ajustes.
 
-<p align="center"><img src="../img/quick/es/rosette_window.jpg" width="520" alt="La nebulosa Roseta terminada en la ventana principal"> <img src="../img/quick/es/export_dialog.png" width="330" alt="Ventana de exportación"></p>
+En las imágenes en color normales este paso se omite.
 
-Si conservaste los pasos intermedios, la imagen está abierta en la ventana principal. Haz clic arriba a la derecha en **Guardar resultado** (Ctrl+E):
+<br clear="right">
 
-<p align="center"><img src="../img/quick/es/btn_save.png" height="34" alt="3.3 Guardar y exportar"></p>
+<p align="center"><img src="../img/manual/common/step_hubble_1.jpg" width="48%" alt="El aspecto Hubble"> <img src="../img/manual/common/step_hubble_2.jpg" width="48%" alt="El aspecto Hubble"><br><sub>Antes y después con la paleta Soft</sub></p>
 
-- **Formato**: JPG o PNG para compartir, TIFF para imprimir, FITS para seguir trabajando en otros programas (con coordenadas celestes, sin rótulos).
-- **Tamaño**: resolución completa o tamaños habituales como 4K, web y foros, Full HD o Instagram.
-- **En la imagen**: nombres de objetos, cuadrícula, escala, tu firma y un cuadro de información pueden dibujarse en archivos JPG y PNG. Se configuran en el menú **Salida**.
+## 4. Guardar y compartir
 
-<!-- pagebreak -->
+<img src="../img/manual/es/export_dialog.jpg" align="right" width="458" alt="Guardar y compartir">
 
-## 4. Camino 2: paso a paso
+Pulsa **Guardar resultado** arriba a la derecha o usa **Ctrl+E**.
 
-Si quieres ver y decidir cada paso tú mismo, recorre las fases de la izquierda. No necesitas entender cada control deslizante: cada paso se abre con los valores que SmartAstro recomienda para tu imagen.
+- **JPG** para compartir, **PNG** o **TIFF** para imprimir y editar, **FITS** para otros programas de astronomía.
+- **Tamaño**: resolución completa o menor, por ejemplo para foros o Instagram.
+- **En la imagen**: nombres de objetos, firma, cuadro de información y más.
 
-### 4.1 Cómo funciona un paso
+<br clear="right">
 
-<img src="../img/quick/es/rosette_stretch.jpg" align="right" width="460" alt="4.1 Cómo funciona un paso">
+<img src="../img/manual/es/beforeafter_dialog.jpg" align="right" width="458" alt="Guardar y compartir">
 
-1. **Fases** (arriba a la izquierda): Preparar, Calibrar, Aclarar, Estirar, Color, Pulir. Las pequeñas constelaciones se llenan de estrellas a medida que terminas pasos.
-2. Debajo, los **pasos** de la fase elegida.
-3. **Opciones** del paso: elige una herramienta y, si quieres, mueve los controles. Las herramientas en vivo muestran cada cambio en la imagen al instante.
-4. Haz clic en **Aplicar**. El paso se calcula y te quedas en él, para comparar y ajustar. El botón **Paso siguiente** queda resaltado.
-5. Si vuelves a mover un control, **Aplicar** se resalta de nuevo. Cuando estés satisfecho, haz clic en **Paso siguiente**.
+En el menú **Salida** hay todavía más:
 
-Cada resultado se guarda como **instantánea** en la columna de la derecha. Un clic en una instantánea vuelve a mostrar ese estado; **Ctrl+Z** deshace el último paso.
+- **Antes/después**: la imagen apilada y el resultado, uno junto al otro.
+- **Imagen del flujo de trabajo**: todos los pasos en mosaico en una sola imagen.
+- **Processing Clip**: el camino hasta la imagen final en un vídeo corto.
 
-### 4.2 El último paso: guarda tu resultado
-
-<img src="../img/quick/es/rosette_done.jpg" align="right" width="380" alt="4.2 El último paso: guarda tu resultado">
-
-Tras el último paso (**Devolver estrellas**) SmartAstro te indica que tu imagen está terminada:
-
-- **Guardar resultado …** abre la ventana de exportación del apartado 3.3.
-- **Sacarle aún más partido**: nombres de objetos, firma, cuadro de información, imagen del flujo de trabajo e imagen antes/después.
-- **Volver al último paso** si quieres cambiar algo.
-
-Consejo: **Archivo › Guardar proyecto** (Ctrl+S) conserva todas las instantáneas, para que más tarde puedas seguir exactamente donde lo dejaste.
+<br clear="right">
 
 ## 5. Conviene saber
 
-- **Ayudas emergentes**: deja el ratón sobre cualquier botón o control para ver una breve explicación. Se pueden desactivar en **Ver**.
-- La **comparación A/B** (Ctrl+B) muestra un deslizador antes/después en la imagen; **A la ventana de comparación** (Ctrl+K) abre un estado en su propia ventana.
-- **Flujos de trabajo**: tu propio orden de pasos, herramientas y valores se puede guardar en **Flujo de trabajo › Guardar flujo de trabajo**.
-- El manual completo explica cada menú, cada paso y cada control: consulta el [manual](../manual/MANUAL_es.md).
+- Continuar más tarde: **Archivo › Guardar proyecto** (Ctrl+S) guarda todas las instantáneas.
+- Comparar: **Comparación A/B** (Ctrl+B) divide la imagen en antes y después.
+- Explicaciones: deja el ratón quieto sobre un botón o un control.
+- Tu propio flujo: **Flujo de trabajo › Guardar flujo de trabajo** recuerda pasos, herramientas y valores.
+- ¿Algo no funciona? **Ajustes › Informar de un problema** crea un archivo que puedes enviar a la dirección indicada.
+- Leer más: el **signo de interrogación** de arriba a la derecha abre el manual completo y los videotutoriales.
 
-<p align="center"><sub>SmartAstro es software gratuito. Los programas de terceros mencionados (GraXpert, Cosmic Clarity, RC Astro, StarNet) pertenecen a sus fabricantes.</sub></p>
+<p align="center"><img src="../img/manual/common/closing.jpg" width="100%" alt="IC 410"><br><sub>IC 410, procesada con SmartAstro</sub></p>
+
+---
+
+📖 **[Todos los pasos y controles en detalle: el manual completo](../manual/MANUAL_es.md)**
+

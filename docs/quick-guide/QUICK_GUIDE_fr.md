@@ -1,145 +1,149 @@
-<p align="center"><img src="../img/logo.png" width="96" alt="SmartAstro logo"></p>
+<p align="center"><img src="../img/logo.png" width="96" alt="SmartAstro"></p>
 
 <h1 align="center">SmartAstro · Guide rapide</h1>
 
-<p align="center"><b>D'une image empilée de votre télescope intelligent à une astrophoto terminée en quelques clics.</b><br>
-Exemple tout au long de ce guide : <b>NGC 2237, la nébuleuse de la Rosette</b>, prise bi-bande, finalisée avec le look Hubble <b>« Soft »</b>.</p>
+🌐 [English](README.md) · [Deutsch](QUICK_GUIDE_de.md) · [Español](QUICK_GUIDE_es.md) · [Français](QUICK_GUIDE_fr.md) · [简体中文](QUICK_GUIDE_zh.md) · [PDF](../pdf/SmartAstro_Quick_Guide_FR.pdf)
 
-🌐 [English](README.md) · [Deutsch](QUICK_GUIDE_de.md) · [Español](QUICK_GUIDE_es.md) · [Français](QUICK_GUIDE_fr.md) · [简体中文](QUICK_GUIDE_zh.md)
+<p align="center"><b>De l'image empilée de votre télescope intelligent à l'astrophoto finie en quelques clics.</b><br><sub>SmartAstro 1.12.26p</sub></p>
 
 ---
 
 ## Sommaire
 
 - [1. Avant de commencer](#1-avant-de-commencer)
-- [2. Premier démarrage](#2-premier-démarrage)
-  - [2.1 Choisir la langue](#21-choisir-la-langue)
-  - [2.2 Programmes externes](#22-programmes-externes)
-- [3. Voie 1 : la voie rapide (flux automatique)](#3-voie-1--la-voie-rapide-flux-automatique)
-  - [3.1 Ouvrir votre image](#31-ouvrir-votre-image)
-  - [3.2 Lancer le flux automatique](#32-lancer-le-flux-automatique)
-  - [3.3 Enregistrer et exporter](#33-enregistrer-et-exporter)
-- [4. Voie 2 : étape par étape](#4-voie-2--étape-par-étape)
-  - [4.1 Comment fonctionne une étape](#41-comment-fonctionne-une-étape)
-  - [4.2 La dernière étape : enregistrer le résultat](#42-la-dernière-étape--enregistrer-le-résultat)
+  - [1.1 Télécharger et lancer](#11-télécharger-et-lancer)
+  - [1.2 Programmes complémentaires](#12-programmes-complémentaires)
+  - [1.3 Votre image](#13-votre-image)
+- [2. La voie rapide : le flux automatique](#2-la-voie-rapide--le-flux-automatique)
+- [3. La voie détaillée : étape par étape](#3-la-voie-détaillée--étape-par-étape)
+  - [3.1 Les six phases](#31-les-six-phases)
+  - [3.2 Le rendu Hubble](#32-le-rendu-hubble)
+- [4. Enregistrer et partager](#4-enregistrer-et-partager)
 - [5. Bon à savoir](#5-bon-à-savoir)
 
 ---
 
 ## 1. Avant de commencer
 
-Téléchargez le dernier `SmartAstro.exe` depuis la page **Releases** de ce dépôt et lancez-le d'un double-clic. Aucune installation n'est nécessaire.
+### 1.1 Télécharger et lancer
 
-> **Windows SmartScreen :** SmartAstro est un programme gratuit et n'est pas signé avec un certificat payant. Au premier démarrage, Windows peut afficher *« Windows a protégé votre ordinateur »*. Cliquez sur **Informations complémentaires** puis sur **Exécuter quand même**. Il suffit de le faire une seule fois.
+Téléchargez la dernière version de `SmartAstro.exe` sur la page **Releases** de GitHub, placez-la dans son propre dossier et lancez-la d'un double-clic. Il n'y a rien à installer. Au premier démarrage, vous choisissez votre langue.
 
-Ce qu'il vous faut : une image empilée de votre télescope intelligent (FITS, TIFF, PNG ou JPG). Un fichier FITS tout droit sorti du télescope (encore *linéaire*, donc très sombre) donne les meilleurs résultats.
+> **Windows SmartScreen :** SmartAstro est gratuit et n'est pas signé avec un certificat payant. Windows peut donc afficher « Windows a protégé votre ordinateur » au premier démarrage. Cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 
-<!-- pagebreak -->
+### 1.2 Programmes complémentaires
 
-## 2. Premier démarrage
+<img src="../img/manual/fr/first_found.jpg" align="right" width="364" alt="Programmes complémentaires">
 
-Au tout premier démarrage, SmartAstro pose deux courtes questions. Ensuite, il s'ouvre toujours directement sur la fenêtre principale.
+Au premier démarrage, SmartAstro cherche sur votre PC les programmes qu'il peut utiliser. Pour commencer, deux programmes gratuits suffisent :
 
-### 2.1 Choisir la langue
+- **GraXpert** réduit le bruit, améliore la netteté et retire les gradients.
+- **StarNet** retire les étoiles pour que vous puissiez travailler la nébuleuse seule.
 
-<img src="../img/fr/first_language.png" align="right" width="340" alt="2.1 Choisir la langue">
+Cosmic Clarity, SyQon et RC Astro (payant) sont aussi pris en charge, mais pas nécessaires. Sous **Réglages › Programmes externes**, **Télécharger** mène à la page de l'éditeur. **Tester** vérifie avec une petite image que tout fonctionne.
 
-Choisissez votre langue dans la liste et confirmez. Vous pouvez la changer à tout moment dans **Réglages › Langue** (prise en compte après un redémarrage).
+<br clear="right">
 
-### 2.2 Programmes externes
+### 1.3 Votre image
 
-SmartAstro fait l'essentiel du travail tout seul. Quelques étapes peuvent en plus utiliser des programmes connus, gratuits ou payants. Au premier démarrage, SmartAstro les cherche sur votre ordinateur et affiche ce qu'il a trouvé :
+<img src="../img/manual/fr/filter_dialog.jpg" align="right" width="364" alt="Votre image">
 
-<p align="center"><img src="../img/fr/first_found.png" width="400" alt="2.2 Programmes externes"> <img src="../img/fr/tools_dialog.png" width="470" alt="2.2 Programmes externes"></p>
+L'idéal est l'image empilée linéaire, telle que votre télescope l'enregistre. Elle est encore très sombre. SmartAstro lit les formats FITS, XISF, TIFF, PNG et JPG. **Faites simplement glisser le fichier sur la fenêtre** ou utilisez **Fichier › Ouvrir image(s)**. Ouvrez ensemble les fichiers d'un même objet.
 
-- ✓ vert : trouvé et prêt à l'emploi.
-- ✗ rouge : introuvable. Le lien **Télécharger** ouvre la page de l'éditeur. Toutes les étapes fonctionnent aussi sans ces programmes ; vous avez simplement moins d'outils au choix.
-- RC Astro est un produit payant et entièrement facultatif.
+SmartAstro demande ensuite quel filtre a servi à la prise de vue. Le plus souvent, il est déjà indiqué dans le fichier et vous confirmez simplement avec **Oui, exact**.
 
-Cliquez sur **Continuer vers les réglages** et la fenêtre **Programmes externes** s'ouvre. Vous pouvez y vérifier ou modifier les chemins. **Chercher** relance la recherche, **…** permet de choisir le fichier du programme à la main et **Tester** traite une petite image de test pour vérifier que tout fonctionne. Cette fenêtre se rouvre à tout moment via **Réglages › Programmes externes**.
+<br clear="right">
 
-<!-- pagebreak -->
+## 2. La voie rapide : le flux automatique
 
-## 3. Voie 1 : la voie rapide (flux automatique)
+Le flux automatique traite tout seul une image ou un dossier entier. Il mesure chaque image et choisit les valeurs adaptées.
 
-Le flux automatique exécute toutes les étapes tout seul, toujours avec les valeurs que SmartAstro mesure sur votre image. C'est le chemin le plus rapide vers un bon résultat.
+1. Cliquez sur **Flux automatique** dans la barre de menus, en haut.
+2. Choisissez vos images : **Choisir des fichiers**, **Choisir un dossier** ou **Image actuelle** pour l'image ouverte.
+3. Laissez **Réglages recommandés** sélectionné et vérifiez le filtre dans la colonne de droite.
+4. Pour modifier l'image plus tard, cochez **Conserver toutes les étapes intermédiaires**.
+5. Cliquez sur **Lancer**. La durée approximative est indiquée au-dessus.
 
-### 3.1 Ouvrir votre image
+<p align="center"><img src="../img/manual/fr/auto_dialog.jpg" width="728" alt="La voie rapide : le flux automatique"><br><sub>Trois images à partir de cinq fichiers : SmartAstro reconnaît ce qui va ensemble.</sub></p>
 
-<img src="../img/quick/fr/start_page.png" align="right" width="440" alt="3.1 Ouvrir votre image">
+Les images finies se trouvent dans le dossier **Résultats SmartAstro**, à côté de vos prises de vue. Pour les nébuleuses prises avec un filtre bi-bande, le rendu Hubble est déjà inclus.
 
-**Faites simplement glisser votre fichier sur la fenêtre**, ou cliquez sur le grand champ au centre. Vous pouvez aussi utiliser **Fichier › Ouvrir image(s)** (Ctrl+O).
+## 3. La voie détaillée : étape par étape
 
-Les images bi-bande sont reconnues d'après le fichier. Le look Hubble est alors activé automatiquement ; pour un seul fichier bi-bande, SmartAstro choisit la variante **Soft**.
+Ici, c'est vous qui décidez. Chaque étape s'ouvre avec les valeurs que SmartAstro recommande pour votre image. Il n'est donc pas nécessaire de comprendre tous les curseurs.
 
-### 3.2 Lancer le flux automatique
+<p align="center"><img src="../img/manual/fr/window_full.jpg" width="100%" alt="La voie détaillée : étape par étape"><br><sub>1 Menus · 2 Phases · 3 Étapes · 4 Options · 5 Image · 6 Instantanés · 7 Enregistrer le résultat</sub></p>
 
-Le flux automatique peut être lancé à deux endroits :
+1. En haut à gauche, vous voyez les six **phases** et, en dessous, les **étapes** de la phase choisie.
+2. Cliquez sur **Appliquer**. L'étape est calculée et vous voyez le résultat dans l'image.
+3. Cela ne vous plaît pas ? Déplacez un curseur et cliquez de nouveau sur **Appliquer**. **↺ Auto** rétablit la valeur recommandée.
+4. **Étape suivante →** permet d'avancer, **Passer** laisse une étape de côté.
 
-| Où | Bouton |
+Chaque étape calculée reste à droite sous forme d'**instantané**. Un double-clic vous y ramène, **Ctrl+Z** annule la dernière étape. Votre image d'origine n'est jamais modifiée.
+
+### 3.1 Les six phases
+
+| Phase | Ce qui se passe |
 |---|---|
-| Barre de menus, toujours visible | <img src="../img/quick/fr/btn_auto.png" height="30" alt="3.2 Lancer le flux automatique"> |
-| Page d'accueil, avant d'ouvrir une image | **Lancer le flux automatique** |
+| **Préparer** | Couper les bords, trouver la position dans le ciel, retirer les pixels chauds, le gradient et la dominante de couleur du fond |
+| **Calibrer** | Couleurs naturelles d'après les étoiles, retirer la dominante verte et, pour les galaxies, ajouter le Hα si vous le souhaitez |
+| **Clarifier** | Accentuer, réduire le bruit et retirer les étoiles |
+| **Étirer** | L'image sombre devient claire, puis les courbes affinent le contraste |
+| **Couleur** | Rendu Hubble, décalage des couleurs et saturation |
+| **Affiner** | Contraste local, retirer le voile, remettre les étoiles et lisser le dernier grain |
 
-<img src="../img/quick/fr/auto_dialog.png" align="right" width="440" alt="3.2 Lancer le flux automatique">
+<p align="center"><img src="../img/manual/common/step_stretch_1.jpg" width="48%" alt="Les six phases"> <img src="../img/manual/common/step_stretch_2.jpg" width="48%" alt="Les six phases"><br><sub>Le moment le plus important : l'étirement révèle ce que contient l'image.</sub></p>
 
-La fenêtre du flux automatique s'ouvre :
+### 3.2 Le rendu Hubble
 
-1. **Choisir des fichiers …** ou **Choisir un dossier …** : une image ou tout un dossier de fichiers FITS. Les fichiers d'un même objet pris avec des filtres différents sont combinés en une seule image.
-2. Choisissez les réglages : **Réglages recommandés** (le mieux pour commencer), **Derniers réglages** ou **Ouvrir les réglages** pour activer ou désactiver certaines étapes et choisir les outils.
-3. Pour la nébuleuse de la Rosette, vérifiez que l'étape **Look Hubble** utilise **Soft**.
-4. Facultatif : **Conserver toutes les étapes intermédiaires**. Chaque étape est alors enregistrée comme instantané et l'image s'ouvre ensuite dans la fenêtre principale, pour pouvoir encore modifier certaines étapes.
-5. Cliquez sur **Appliquer**. SmartAstro affiche la progression ainsi qu'une estimation du temps et de l'espace disque nécessaires.
+<img src="../img/manual/fr/opt_hubble.jpg" align="right" width="260" alt="Le rendu Hubble">
 
-### 3.3 Enregistrer et exporter
+Pour les nébuleuses prises avec un filtre bi-bande ou à bande étroite, il y a l'étape **Hubble Studio**. Elle colore l'hydrogène et le soufre en doré et l'oxygène en bleu.
 
-Une fois le flux automatique terminé, les résultats se trouvent dans le dossier **SmartAstro Ergebnisse** à côté de votre image : l'image terminée en **JPG, PNG, TIFF ou FITS**, si vous le souhaitez une image **avant/après** (l'empilement d'origine à côté du résultat) et une **image du flux de travail** qui montre chaque étape sous forme de petite vignette.
+- Le plus simple : choisissez **Soft** et cliquez sur **Appliquer**.
+- Avec plus de contrôle : **Ouvrir Hubble Studio** vous guide en cinq étapes à travers la palette, les couleurs et la structure.
+- Pour les utilisateurs expérimentés : le mode **Expert** propose douze palettes et tous les réglages.
 
-<p align="center"><img src="../img/quick/fr/rosette_window.jpg" width="520" alt="La nébuleuse de la Rosette terminée dans la fenêtre principale"> <img src="../img/quick/fr/export_dialog.png" width="330" alt="Fenêtre d'export"></p>
+Pour les images couleur normales, cette étape est ignorée.
 
-Si vous avez conservé les étapes intermédiaires, l'image est ouverte dans la fenêtre principale. Cliquez en haut à droite sur **Enregistrer le résultat** (Ctrl+E) :
+<br clear="right">
 
-<p align="center"><img src="../img/quick/fr/btn_save.png" height="34" alt="3.3 Enregistrer et exporter"></p>
+<p align="center"><img src="../img/manual/common/step_hubble_1.jpg" width="48%" alt="Le rendu Hubble"> <img src="../img/manual/common/step_hubble_2.jpg" width="48%" alt="Le rendu Hubble"><br><sub>Avant et après avec la palette Soft</sub></p>
 
-- **Format** : JPG ou PNG pour partager, TIFF pour imprimer, FITS pour continuer dans d'autres programmes (avec coordonnées célestes, sans inscriptions).
-- **Taille** : pleine résolution ou tailles courantes comme 4K, web et forums, Full HD ou Instagram.
-- **Dans l'image** : noms des objets, grille, échelle, votre signature et un encadré d'informations peuvent être dessinés dans les fichiers JPG et PNG. Ils se règlent dans le menu **Sortie**.
+## 4. Enregistrer et partager
 
-<!-- pagebreak -->
+<img src="../img/manual/fr/export_dialog.jpg" align="right" width="458" alt="Enregistrer et partager">
 
-## 4. Voie 2 : étape par étape
+Cliquez en haut à droite sur **Enregistrer le résultat** ou appuyez sur **Ctrl+E**.
 
-Si vous voulez voir et décider chaque étape vous-même, parcourez les phases à gauche. Inutile de comprendre chaque curseur : chaque étape s'ouvre avec les valeurs que SmartAstro recommande pour votre image.
+- **JPG** pour partager, **PNG** ou **TIFF** pour l'impression et la retouche, **FITS** pour les autres logiciels d'astronomie.
+- **Taille** : pleine résolution ou plus petit, par exemple pour les forums ou Instagram.
+- **Dans l'image** : noms des objets, signature, encadré d'informations et plus.
 
-### 4.1 Comment fonctionne une étape
+<br clear="right">
 
-<img src="../img/quick/fr/rosette_stretch.jpg" align="right" width="460" alt="4.1 Comment fonctionne une étape">
+<img src="../img/manual/fr/beforeafter_dialog.jpg" align="right" width="458" alt="Enregistrer et partager">
 
-1. **Phases** (en haut à gauche) : Préparer, Calibrer, Clarifier, Étirer, Couleur, Affiner. Les petites constellations se remplissent d'étoiles au fur et à mesure des étapes terminées.
-2. En dessous, les **étapes** de la phase choisie.
-3. **Options** de l'étape : choisissez un outil et, si vous le souhaitez, déplacez les curseurs. Les outils en direct montrent chaque modification immédiatement dans l'image.
-4. Cliquez sur **Appliquer**. L'étape est calculée et vous y restez pour comparer et ajuster. Le bouton **Étape suivante** est maintenant mis en évidence.
-5. Si vous déplacez de nouveau un curseur, **Appliquer** est de nouveau mis en évidence. Quand le résultat vous plaît, cliquez sur **Étape suivante**.
+Le menu **Sortie** offre encore plus :
 
-Chaque résultat est conservé comme **instantané** dans la colonne de droite. Un clic sur un instantané réaffiche cet état ; **Ctrl+Z** annule la dernière étape.
+- **Avant/après** : l'image empilée et le résultat côte à côte.
+- **Image du flux de travail** : toutes les étapes en mosaïque sur une seule image.
+- **Processing Clip** : le chemin jusqu'à l'image finie en une courte vidéo.
 
-### 4.2 La dernière étape : enregistrer le résultat
-
-<img src="../img/quick/fr/rosette_done.jpg" align="right" width="380" alt="4.2 La dernière étape : enregistrer le résultat">
-
-Après la dernière étape (**Remettre les étoiles**), SmartAstro vous indique que votre image est terminée :
-
-- **Enregistrer le résultat …** ouvre la fenêtre d'export présentée en 3.3.
-- **En tirer encore plus** : noms des objets, signature, encadré d'informations, image du flux de travail et image avant/après.
-- **Retour à la dernière étape** si vous souhaitez modifier quelque chose.
-
-Astuce : **Fichier › Enregistrer le projet** (Ctrl+S) conserve tous les instantanés, pour reprendre plus tard exactement là où vous vous êtes arrêté.
+<br clear="right">
 
 ## 5. Bon à savoir
 
-- **Info-bulles** : laissez la souris sur un bouton ou un curseur pour une courte explication. Elles se désactivent dans **Affichage**.
-- La **comparaison A/B** (Ctrl+B) affiche un volet avant/après dans l'image ; **Vers la fenêtre de comparaison** (Ctrl+K) ouvre un état dans sa propre fenêtre.
-- **Flux de travail** : votre propre ordre d'étapes, d'outils et de valeurs s'enregistre via **Flux de travail › Enregistrer le flux de travail**.
-- Le manuel complet explique chaque menu, chaque étape et chaque curseur : voir le [manuel](../manual/MANUAL_fr.md).
+- Continuer plus tard : **Fichier › Enregistrer le projet** (Ctrl+S) enregistre tous les instantanés.
+- Comparer : **Comparaison A/B** (Ctrl+B) partage l'image en avant et après.
+- Explications : laissez la souris immobile sur un bouton ou un curseur.
+- Votre propre flux : **Flux de travail › Enregistrer le flux de travail** mémorise les étapes, les outils et les valeurs.
+- Quelque chose ne marche pas ? **Réglages › Signaler un problème** crée un fichier que vous pouvez envoyer à l'adresse affichée.
+- En savoir plus : le **point d'interrogation** en haut à droite ouvre le manuel complet et les tutoriels vidéo.
 
-<p align="center"><sub>SmartAstro est un logiciel gratuit. Les programmes tiers mentionnés (GraXpert, Cosmic Clarity, RC Astro, StarNet) appartiennent à leurs éditeurs.</sub></p>
+<p align="center"><img src="../img/manual/common/closing.jpg" width="100%" alt="IC 410"><br><sub>IC 410, traitée avec SmartAstro</sub></p>
+
+---
+
+📖 **[Chaque étape et chaque curseur en détail : le manuel complet](../manual/MANUAL_fr.md)**
+
