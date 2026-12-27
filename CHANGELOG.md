@@ -3,6 +3,11 @@
 All notable changes to SmartAstro. Downloads: [Releases](../../releases).
 Version numbers: `1.<month>.<year>` plus a letter for each further release of that month (for example 1.12.26b).
 
+## 1.12.26q · December 2026
+
+### Improved
+- **Stacks with single pixels above 1:** some 32-bit FITS stacks, for example from Siril, contain a few star cores brighter than 1. SmartAstro can now handle such files too. Before, the picture came out almost black.
+
 ## 1.12.26p · December 2026
 
 ### New
