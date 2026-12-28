@@ -18,6 +18,8 @@ Version numbers: `1.<month>.<year>` plus a letter for each further release of th
 
 ### Fixed
 - **Bandwidth sliders in the colour calibration** only had an effect after you had changed the filter. Now they always work.
+- **Folders without write permission:** SmartAstro now also works from folders where Windows does not allow writing, such as C:\Program Files. Before, projects could not be saved there. Projects, workflows, catalogues and the cache are then kept in a SmartAstro folder in your user folder, and SmartAstro tells you once where that is.
+- **Check for updates** failed on some Windows PCs because of an old, expired certificate stored in Windows. If SmartAstro did not tell you about new versions, please download this one once by hand.
 
 ### Good to know
 - With the mask at 1.00 the sky is stretched too, so it shows more grain. This suits nebulae that fill the picture better than galaxies.
