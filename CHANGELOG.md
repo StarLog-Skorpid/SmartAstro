@@ -3,6 +3,26 @@
 All notable changes to SmartAstro. Downloads: [Releases](../../releases).
 Version numbers: `1.<month>.<year>` plus a letter for each further release of that month (for example 1.12.26b).
 
+## 1.12.26r · December 2026
+
+### New
+- **Add Hα colour for nebulae:** this step now also works with two stacks of the same nebula, one without and one with a dual-band filter. Before, it was only for galaxies. SmartAstro asks the same question as for galaxies, also in the Auto workflow. Stars and sky keep their colour, and the default is still a gentle 0.25.
+- **Speed test:** under **Settings › Speed test**, SmartAstro measures in one minute at most how fast your computer is with the programs you have set up. The Auto workflow then shows before the start how long it will probably take, and the remaining time while it runs. SmartAstro asks you only once. The results stay on your computer.
+- **Object name:** if a file does not say where in the sky it was taken, you can now type what it shows, for example M 31 or NGC 6888. The field is in **Find position** and in the colour calibration. It also appears if the search has failed.
+
+### Improved
+- **SmartGradient and SmartMask are faster:** on my PC, SmartMask needs about half the time and SmartGradient about 20 to 50 % less, depending on the picture. Both use the graphics card where it helps, and several processor cores. The result is exactly the same as before in all my test pictures. If something does not work on your computer, and on small computers from the start, SmartAstro calculates as before.
+- **DWARF mini, DWARF 3 and Draco:** the colour calibration now sets the official bandwidths of the built-in dual-band filter by itself. The Draco filters "Astro" and "VIS" are recognised as broadband.
+- **SmartStretch:** at 1.00, **Mask smaller / larger** now covers the whole picture without leaving anything out. Up to 0.75 nothing changes, so the default stays the same.
+- **Find position** also knows common Sharpless numbers such as Sh2-155 without internet.
+
+### Fixed
+- **Bandwidth sliders in the colour calibration** only had an effect after you had changed the filter. Now they always work.
+
+### Good to know
+- With the mask at 1.00 the sky is stretched too, so it shows more grain. This suits nebulae that fill the picture better than galaxies.
+- Saved projects with a mask value above 0.75 can look slightly different when they are calculated again.
+
 ## 1.12.26q · December 2026
 
 ### Improved
@@ -30,11 +50,6 @@ Version numbers: `1.<month>.<year>` plus a letter for each further release of th
 - **Add Hα colour:** the Hα blending has been refined a little further, based on user feedback.
 - **Fine noise reduction:** made it faster, around 50 % (if your graphics card supports it).
 - **SmartMask:** the mask is now calculated partly in the background, so the Stretching menu loads faster.
-
-## 1.12.26o · December 2026
-
-### Improved
-- **Add Hα colour:** the Hα blending has been refined a little further, based on user feedback.
 
 ## 1.12.26n · December 2026
 
