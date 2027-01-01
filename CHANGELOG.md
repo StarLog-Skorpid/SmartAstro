@@ -3,6 +3,25 @@
 All notable changes to SmartAstro. Downloads: [Releases](../../releases).
 Version numbers: `1.<month>.<year>` plus a letter for each further release of that month (for example 1.12.26b).
 
+## 1.12.26s · January 2027
+
+### New
+- **Fine structure in SmartStretch:** spiral arms, dust lanes and filaments keep more of their contrast when the picture is stretched. The large-scale brightness stays almost the same, and the sky does not get more grain. The new slider **Fine structure** is set to 0.80, also in the Auto workflow. Go up to 1.00 for more, or down to 0 for the result as before. How much you see depends on the picture: a lot in M 42 and Andromeda, hardly anything in faint, noisy galaxies.
+
+### Improved
+- **Manual sharpening:** bright parts of galaxies and nebulae are now sharpened too. Before, SmartAstro often took them for stars and left them out. Real stars stay protected, also small ones inside a nebula. The automatic strength is now 1.0 at most; by hand you can still go up to 2.0.
+- **Object names:** SmartAstro now knows 347 objects and regions of the sky without internet, under almost 3,000 names and spellings in English, German, Spanish, French and Chinese. Many labels have better names.
+- **YouTube button:** it now opens the playlist with the videos in your language.
+
+### Fixed
+- **SmartGradient and Andromeda:** in some pictures, SmartGradient removed the glow of the galaxy together with the gradient. This happened with faulty sky maps in the cache, or if the position in the sky was missing. SmartGradient now skips such maps, and without a position it protects the object when too much of its light would be lost.
+- **Incomplete position in the file:** SmartAstro now searches for the position again instead of using wrong values.
+- **Wrong positions of names:** "Flame Nebula", "Cocoon Galaxy" and "Lobster Nebula" led to the wrong object. The labels of Sh2-129, Ou4, Sh2-104, Sh2-105, Sh2-206 and Melotte 72 were in the wrong place.
+
+### Good to know
+- SmartStretch takes about 1 to 5 seconds longer. SmartGradient takes about twice as long if it has to protect an object without a position.
+- Saved projects can look slightly different when they are calculated again, if they use manual sharpening or the automatic values of SmartStretch. If you changed the SmartStretch sliders yourself, **Fine structure** stays at 0 there.
+
 ## 1.12.26r · December 2026
 
 ### New
